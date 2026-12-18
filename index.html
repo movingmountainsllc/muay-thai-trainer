@@ -274,13 +274,14 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=ri(0,i);[a[i
 const mmss=s=>{s=Math.max(0,Math.ceil(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const LEVELS=[['beginner','Beginner'],['intermediate','Intermediate'],['advanced','Advanced']];
-const LV={beginner:{gap:4.4,per:.9,rate:1},intermediate:{gap:3,per:.72,rate:1.08},advanced:{gap:2,per:.58,rate:1.16}};
+const LV={beginner:{gap:4.4,per:.9,rate:.82},intermediate:{gap:3,per:.72,rate:.95},advanced:{gap:2,per:.58,rate:1.08}};
+const VSPEED={slow:.85,normal:1,fast:1.15};
 const PACE={slow:1.35,normal:1,fast:.78};
 
 /* ---------- saved state ---------- */
 const KEY='fight-round-trainer-v2';
 let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
-const S=Object.assign({style:'muaythai',level:'beginner',pace:'normal',call:'numbers',stance:'orthodox',voice:'on',voiceName:'',rounds:5,roundLen:120,rest:60,perStage:3,prog:{}},saved);
+const S=Object.assign({style:'muaythai',level:'beginner',pace:'normal',call:'numbers',stance:'orthodox',voice:'on',vspeed:'normal',voiceName:'',rounds:5,roundLen:120,rest:60,perStage:3,prog:{}},saved);
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const P=()=>{const k=S.style+'.'+S.level;if(!S.prog[k])S.prog[k]={stage:0,done:[0,0,0,0]};return S.prog[k]};
 
@@ -358,7 +359,7 @@ function say(text,rate){
   try{
     if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel();
     const u=new SpeechSynthesisUtterance(text),v=voices.find(v=>v.name===S.voiceName);
-    if(v)u.voice=v;u.lang=v?v.lang:'en-US';u.rate=rate||LV[S.level].rate;speechSynthesis.speak(u);
+    if(v)u.voice=v;u.lang=v?v.lang:'en-US';u.rate=Math.max(.5,Math.min(1.6,(rate?rate*.9:LV[S.level].rate)*(VSPEED[S.vspeed]||1)));speechSynthesis.speak(u);
   }catch(e){}
 }
 let ac,master;
@@ -392,19 +393,20 @@ const SEGS=[
   {k:'call',label:'Call punches as',opts:[['numbers','1-2-3'],['names','Jab, cross']]},
   {k:'stance',label:'Stance',opts:[['orthodox','Orthodox'],['southpaw','Southpaw']]},
   {k:'voice',label:'Callouts',opts:[['on','Voice'],['off','Beep only']]},
+  {k:'vspeed',label:'Voice speed',opts:[['slow','Slower'],['normal','Normal'],['fast','Faster']],voice:true},
 ];
 const seg=(k,opts)=>opts.map(([v,t])=>`<button data-k="${k}" data-v="${v}" aria-pressed="${S[k]===v}">${t}</button>`).join('');
 $('styleSeg').innerHTML=seg('style',[['muaythai','Muay Thai'],['boxing','Boxing']]);
 $('levelSeg').innerHTML=seg('level',LEVELS);
 $('steps').innerHTML=STEPS.map(s=>`<div class="step"><span class="t">${s.label}</span><div><button data-step="${s.k}" data-d="-1" aria-label="Less">&minus;</button><output id="o-${s.k}"></output><button data-step="${s.k}" data-d="1" aria-label="More">+</button></div></div>`).join('');
-$('segs').innerHTML=SEGS.map(g=>`<div><p class="lbl">${g.label}</p><div class="seg">${seg(g.k,g.opts)}</div></div>`).join('');
+$('segs').innerHTML=SEGS.map(g=>`<div${g.voice?' class="vOnly"':''}><p class="lbl">${g.label}</p><div class="seg">${seg(g.k,g.opts)}</div></div>`).join('');
 
 function paint(){
   document.body.classList.toggle('boxing',S.style==='boxing');
   techs();
   document.querySelectorAll('.seg [data-k]').forEach(b=>b.setAttribute('aria-pressed',S[b.dataset.k]===b.dataset.v));
   STEPS.forEach(s=>$('o-'+s.k).textContent=s.fmt(S[s.k]));
-  $('voicePick').hidden=$('testVoice').hidden=S.voice!=='on';
+  $('voicePick').hidden=$('testVoice').hidden=S.voice!=='on';document.querySelectorAll('.vOnly').forEach(e=>e.hidden=S.voice!=='on');
   const p=P(),lvName=LEVELS.find(l=>l[0]===S.level)[1],st=stageData(),done=Math.min(p.done[p.stage],S.perStage);
   $('hEye').textContent=`${S.style==='boxing'?'Boxing':'Muay Thai'} · ${lvName} · Stage ${p.stage+1} of 4`;
   $('hTitle').textContent=st.title;
