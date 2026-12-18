@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fight round trainer</title>
-<meta name="claude:search" content="A Muay Thai and boxing training program for bag work and shadowboxing on an iPad. It moves you through levels and stages week by week, each workout adds new techniques round by round, you can preview every round's combos and how-to tips, then a bell, ring timer and voice call the combos. Looks like a premium fitness app with progress rings and a round timer.">
+<meta name="claude:search" content="A Muay Thai and boxing training program for bag work and shadowboxing on an iPad. It moves you through levels and stages week by week, each workout adds new techniques round by round, you can preview every round's combos and how-to tips, then a bell, ring timer and voice call the combos. A code lock screen guards it, and a workout history log keeps dates, rounds, time and notes. Looks like a premium fitness app with progress rings and a round timer.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -160,6 +160,37 @@ body.paused .timer{opacity:.35}
 .stats span{color:var(--mute);font-size:14px}
 .unlock{border-radius:18px;background:var(--accSoft);padding:18px;margin-bottom:22px;text-align:left}
 .unlock b{font-family:"Inter Tight";font-size:20px}
+#lock{min-height:100vh;min-height:100dvh;display:grid;place-content:center;text-align:center;padding:24px}
+#lock .brand{justify-content:center;flex:none}
+#lock h1{font-size:34px;margin:22px 0 4px}
+#lock p{color:var(--mute);margin:0 0 22px}
+.pinDots{display:flex;gap:16px;justify-content:center;margin-bottom:26px}
+.pinDots i{width:16px;height:16px;border-radius:50%;background:#dcdfe5;transition:background .15s}
+.pinDots i.on{background:var(--acc)}
+.pinDots.bad{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
+.pad{display:grid;grid-template-columns:repeat(3,78px);gap:14px;justify-content:center}
+.pad button{height:78px;border-radius:50%;background:#fff;box-shadow:var(--sh);font-family:"Inter Tight";font-size:28px;font-weight:700}
+.pad button.x{background:none;box-shadow:none;font-size:16px;font-family:Inter;font-weight:600;color:var(--mute)}
+#history{max-width:900px;margin:0 auto;padding:18px 24px 60px}
+.sync{color:var(--mute);font-size:14px;margin:2px 0 12px}
+.hSum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.hSum div{padding:18px 20px}
+.hSum b{display:block;font-family:"Inter Tight";font-weight:800;font-size:clamp(26px,3.6vw,34px);color:var(--acc);font-variant-numeric:tabular-nums}
+.hSum span{color:var(--mute);font-size:14px}
+.hItem{padding:18px 20px;margin-bottom:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px}
+.hItem time{color:var(--mute);font-size:14px}
+.hItem h3{margin:2px 0 8px;font-size:19px;line-height:1.2}
+.hItem .m{display:flex;gap:8px;flex-wrap:wrap}
+.hn{grid-column:1/-1;background:#f7f8fa;border-radius:12px;padding:10px 14px;color:#3b414c;white-space:pre-wrap;overflow-wrap:anywhere}
+.del{color:#b42318;min-height:44px;padding:0 14px;border-radius:12px;background:#fdf0ef;font-weight:600;align-self:start}
+.tag{font-size:13px;font-weight:600;border-radius:999px;padding:6px 12px;background:var(--restSoft);color:var(--rest)}
+.tag.e{background:#fff3e3;color:#b45d00}
+.empty{padding:36px;text-align:center;color:var(--mute)}
+textarea{font:inherit;font-size:16px;width:100%;min-height:96px;border:1px solid var(--line);border-radius:14px;padding:12px 14px;resize:vertical;color:var(--ink);background:#fff}
+.noteBox{text-align:left;margin-bottom:22px;display:grid;gap:8px}
+.noteBox .btn{justify-self:start}
+@media (max-width:560px){.hSum{grid-template-columns:minmax(0,1fr)}}
 .loading{display:grid;place-content:center;min-height:60vh;color:var(--mute)}
 
 @media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}.stages{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -173,9 +204,18 @@ body.paused .timer{opacity:.35}
 
 <div class="loading" id="loading">Loading your program...</div>
 
+<section id="lock" hidden>
+  <div class="brand"><i></i>Fight round trainer</div>
+  <h1>Enter code</h1>
+  <p>Type the 4-digit code to open the app.</p>
+  <div class="pinDots" id="pinDots" aria-live="polite"><i></i><i></i><i></i><i></i></div>
+  <div class="pad" id="pad"></div>
+</section>
+
 <main id="home" hidden>
   <div class="top">
     <div class="brand"><i></i>Fight round trainer</div>
+    <button class="btn ghost" id="hHist">History</button>
     <div class="seg" id="styleSeg"></div>
   </div>
   <div class="layout">
@@ -252,12 +292,24 @@ body.paused .timer{opacity:.35}
   </div>
 </section>
 
+<section id="history" hidden>
+  <div class="pvTop"><button class="btn ghost" id="hiBack">Back</button><h2>Workout history</h2></div>
+  <p class="sync" id="hiSync"></p>
+  <div class="hSum" id="hiSum"></div>
+  <div id="hiList"></div>
+</section>
+
 <section id="done" hidden>
   <div class="card doneCard">
     <h1 id="dTitle">Workout done</h1>
     <p id="dSub">Good work. Shake it out and drink some water.</p>
     <div class="stats" id="dStats"></div>
     <div class="unlock" id="dUnlock" hidden></div>
+    <div class="noteBox">
+      <label class="lbl" for="dNote">Notes on this workout</label>
+      <textarea id="dNote" placeholder="For example: left kick felt weak, more teeps next time"></textarea>
+      <button class="btn sec" id="dSaveNote">Save note</button>
+    </div>
     <div class="actions" style="justify-content:center">
       <button class="btn pri" id="dNext">Back to my program</button>
       <button class="btn sec" id="dAgain">Same workout again</button>
@@ -282,7 +334,7 @@ const PACE={slow:1.35,normal:1,fast:.78};
 const KEY='fight-round-trainer-v2';
 let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
 const S=Object.assign({style:'muaythai',level:'beginner',pace:'normal',call:'numbers',stance:'orthodox',voice:'on',vspeed:'normal',voiceName:'',rounds:5,roundLen:120,rest:60,perStage:3,prog:{}},saved);
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}pushState()};
 const P=()=>{const k=S.style+'.'+S.level;if(!S.prog[k])S.prog[k]={stage:0,done:[0,0,0,0]};return S.prog[k]};
 
 /* ---------- data ---------- */
@@ -428,7 +480,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.stage){P().stage=+b.dataset.stage;save();paint();return}
 });
 $('testVoice').addEventListener('click',()=>{audio();techs();const b=stageData().blocks[0].combos[0];say(b.map(id=>tech(id).say).join(', '))});
-function show(id){['loading','home','preview','work','done'].forEach(x=>$(x).hidden=x!==id);window.scrollTo(0,0)}
+function show(id){['loading','lock','home','history','preview','work','done'].forEach(x=>$(x).hidden=x!==id);window.scrollTo(0,0)}
 
 /* ---------- preview ---------- */
 const chipsMini=ids=>ids.map(id=>{const t=tech(id);return `<span class="mini ${cls(t)}">${esc(t.show)}</span>`}).join('');
@@ -529,12 +581,15 @@ function start(){
 function finish(full){
   clearInterval(timer);
   const p=P(),before=p.done[p.stage];
-  const counts=full||stats.secs>=.8*S.rounds*S.roundLen;
+  const counts=stats.secs>=.8*plan.rounds.length*S.roundLen;
   if(counts){p.done[p.stage]++;save()}
+  lastEntry={id:'w'+Date.now(),kind:'w',at:Date.now(),style:S.style,level:S.level,stage:plan.stage+1,stageTitle:plan.title,rounds:stats.rounds,planned:plan.rounds.length,secs:Math.round(stats.secs),counted:!!counts,note:''};
+  addEntry(lastEntry);
+  $('dNote').value='';$('dSaveNote').textContent='Save note';
   ph=null;try{wake?.release()}catch(e){}
   document.body.classList.remove('rest','warn','paused');
-  $('dTitle').textContent=counts?'Workout done':'Workout ended';
-  $('dSub').textContent=counts?'Good work. Shake it out and drink some water.':'Ended early, so this one does not count toward your stage.';
+  $('dTitle').textContent=counts?'Workout done':'Workout ended early';
+  $('dSub').textContent=counts?'Good work. Shake it out and drink some water.':'Less than 80% of the round time was worked (ended or skipped early), so this one does not count toward your stage.';
   $('dStats').innerHTML=[[mmss(Math.round(stats.secs)),'time worked'],[stats.rounds+'/'+plan.rounds.length,'rounds'],[stats.combos+stats.drills,'callouts']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
   const u=$('dUnlock');u.hidden=true;
   if(counts){
@@ -573,9 +628,135 @@ $('wCombo').addEventListener('click',repeat);
 $('wCombo').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();repeat()}});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&ph){keepAwake();audio()}});
 
+/* ---------- history and sync ---------- */
+const HKEY='fight-round-trainer-history';
+let local=[];try{local=JSON.parse(localStorage.getItem(HKEY)||'[]')}catch(e){}
+const saveLocal=()=>{try{localStorage.setItem(HKEY,JSON.stringify(local))}catch(e){}};
+let db=null,uid=null,remote=null,stateReady=false,lastEntry=null,pushT=null,pushing=false;
+const col=()=>db.collection('data/users/'+uid);
+const SETK=['style','level','pace','call','stance','voice','vspeed','voiceName','rounds','roundLen','rest','perStage'];
+function pushState(){
+  if(!db||!stateReady)return;
+  clearTimeout(pushT);
+  pushT=setTimeout(async()=>{
+    if(pushing){pushState();return}
+    pushing=true;
+    const settings={};SETK.forEach(k=>settings[k]=S[k]);
+    try{await col().doc('state').set({kind:'s',settings,prog:JSON.parse(JSON.stringify(S.prog))})}catch(e){}
+    pushing=false;
+  },1500);
+}
+function mergeState(r){
+  if(r.settings)SETK.forEach(k=>{if(r.settings[k]!==undefined)S[k]=r.settings[k]});
+  for(const [k,v] of Object.entries(r.prog||{})){
+    const l=S.prog[k];
+    if(!l){S.prog[k]={stage:v.stage|0,done:(v.done||[0,0,0,0]).slice()};continue}
+    l.stage=Math.max(l.stage|0,v.stage|0);
+    l.done=l.done.map((d,i)=>Math.max(d|0,(v.done||[])[i]|0));
+  }
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  if(!$('home').hidden)paint();
+}
+async function initSync(){
+  try{
+    const c=window.claude;if(!c||!c.use)return;
+    const [d,u]=await Promise.all([c.use('db'),c.use('user')]);
+    const id=u?await u.id():null;
+    if(!d||!id)return;
+    db=d;uid=id;
+    const st=await col().doc('state').get();
+    if(st.exists)mergeState(st.data());
+    stateReady=true;pushState();
+    for(const e of local.filter(e=>!e.synced)){
+      try{await col().doc(e.id).set(Object.assign({},e,{synced:true}));e.synced=true;saveLocal()}catch(err){}
+    }
+    col().onSnapshot(snap=>{
+      remote=snap.docs.map(x=>x.data()).filter(x=>x&&x.kind==='w');
+      if(!$('history').hidden)renderHistory();
+    },()=>{});
+    if(!$('history').hidden)renderHistory();
+  }catch(e){db=null}
+}
+async function addEntry(e){
+  if(db){try{await col().doc(e.id).set(Object.assign({},e,{synced:true}));return}catch(err){}}
+  local.unshift(Object.assign({},e,{synced:false}));saveLocal();
+}
+async function updateEntry(id,patch){
+  const l=local.find(x=>x.id===id);
+  if(l){Object.assign(l,patch);saveLocal();if(!l.synced)return}
+  if(db){try{await col().doc(id).update(patch)}catch(e){}}
+}
+async function deleteEntry(id){
+  local=local.filter(x=>x.id!==id);saveLocal();
+  if(db){try{await col().doc(id).delete()}catch(e){}}
+  if(remote)remote=remote.filter(x=>x.id!==id);
+  renderHistory();
+}
+function entries(){
+  const m=new Map();
+  for(const e of local)m.set(e.id,e);
+  if(remote){for(const e of local)if(e.synced)m.delete(e.id);for(const e of remote)m.set(e.id,e)}
+  return [...m.values()].sort((a,b)=>(b.at||0)-(a.at||0));
+}
+const hm=t=>t>=3600?Math.floor(t/3600)+' h '+Math.round(t%3600/60)+' min':Math.round(t/60)+' min';
+const lvlName=v=>(LEVELS.find(l=>l[0]===v)||['',String(v)])[1];
+function renderHistory(){
+  const L=entries(),n=new Date();
+  $('hiSync').textContent=db?'Synced to your Claude account. It shows on every device where you are signed in to Claude.':'Saved on this device only. Open the app while signed in to Claude to sync it.';
+  const tot=L.reduce((a,e)=>a+(+e.secs||0),0);
+  const month=L.filter(e=>{const d=new Date(e.at);return d.getMonth()===n.getMonth()&&d.getFullYear()===n.getFullYear()}).length;
+  $('hiSum').innerHTML=[[L.length,'workouts'],[hm(tot),'total time'],[month,'this month']].map(([b,t])=>`<div class="card"><b>${esc(b)}</b><span>${t}</span></div>`).join('');
+  $('hiList').innerHTML=L.length?L.map(e=>{
+    const d=new Date(e.at);
+    const when=d.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric',year:'numeric'})+' · '+d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'});
+    return `<article class="card hItem"><div><time>${esc(when)}</time><h3>${e.style==='boxing'?'Boxing':'Muay Thai'} · ${esc(lvlName(e.level))} · Stage ${esc(e.stage)}</h3>
+      <div class="m"><span class="pill">${esc(e.stageTitle)}</span><span class="pill">${esc(e.rounds)}/${esc(e.planned)} rounds</span><span class="pill">${esc(mmss(+e.secs||0))} worked</span><span class="tag${e.counted?'':' e'}">${e.counted?'Completed':'Ended early'}</span></div></div>
+      <button class="del" data-del="${esc(e.id)}">Delete</button>${e.note?`<div class="hn">${esc(e.note)}</div>`:''}</article>`;
+  }).join(''):`<div class="card empty">No workouts yet. Finish a workout and it shows up here.</div>`;
+}
+$('hHist').addEventListener('click',()=>{renderHistory();show('history')});
+$('hiBack').addEventListener('click',()=>{paint();show('home')});
+$('hiList').addEventListener('click',e=>{
+  const b=e.target.closest('[data-del]');if(!b)return;
+  if(b.dataset.arm){deleteEntry(b.dataset.del);return}
+  b.dataset.arm='1';b.textContent='Tap to confirm';
+  setTimeout(()=>{if(b.isConnected){delete b.dataset.arm;b.textContent='Delete'}},3000);
+});
+$('dSaveNote').addEventListener('click',async()=>{
+  if(!lastEntry)return;
+  const v=$('dNote').value.trim().slice(0,2000);
+  lastEntry.note=v;$('dSaveNote').textContent='Saving...';
+  await updateEntry(lastEntry.id,{note:v});
+  $('dSaveNote').textContent='Note saved';
+});
+$('dNote').addEventListener('input',()=>{$('dSaveNote').textContent='Save note'});
+
+/* ---------- code lock ---------- */
+const LOCKK='fight-round-trainer-unlock',LOCKH='2f30fcdfa6a14f88b828b3098e48832afbd7dd755499818fc85a6253450b6653';
+let pin='';
+const unlocked=()=>{try{return localStorage.getItem(LOCKK)===LOCKH}catch(e){return false}};
+async function hashPin(v){
+  try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('frt:'+v));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+  catch(e){return Number(v)*13===49101?LOCKH:''}
+}
+$('pad').innerHTML=['1','2','3','4','5','6','7','8','9','','0','del'].map(k=>k===''?'<span></span>':k==='del'?'<button class="x" data-pin="del" aria-label="Delete digit">Delete</button>':`<button data-pin="${k}">${k}</button>`).join('');
+function pinDots(){[...$('pinDots').children].forEach((d,i)=>d.classList.toggle('on',i<pin.length))}
+async function pinKey(k){
+  if(k==='del'){pin=pin.slice(0,-1);pinDots();return}
+  if(pin.length>=4)return;
+  pin+=k;pinDots();
+  if(pin.length===4){
+    const ok=(await hashPin(pin))===LOCKH;
+    if(ok){try{localStorage.setItem(LOCKK,LOCKH)}catch(e){}pin='';paint();show('home')}
+    else{const el=$('pinDots');el.classList.remove('bad');void el.offsetWidth;el.classList.add('bad');setTimeout(()=>{pin='';pinDots()},350)}
+  }
+}
+$('pad').addEventListener('click',e=>{const b=e.target.closest('[data-pin]');if(b)pinKey(b.dataset.pin)});
+document.addEventListener('keydown',e=>{if($('lock').hidden)return;if(/^\d$/.test(e.key))pinKey(e.key);else if(e.key==='Backspace')pinKey('del')});
+
 /* ---------- boot ---------- */
 Promise.all(['muaythai','boxing'].map(s=>fetch('data/'+s+'.json').then(r=>{if(!r.ok)throw new Error(s);return r.json()}).then(j=>DATA[s]=j)))
-  .then(()=>{paint();show('home')})
+  .then(()=>{paint();show(unlocked()?'home':'lock');initSync()})
   .catch(()=>{$('loading').textContent='Could not load the drill library. Reload the page to try again.'});
 }
 </script>
