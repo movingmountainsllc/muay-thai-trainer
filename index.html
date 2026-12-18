@@ -4,172 +4,265 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fight round trainer</title>
-<meta name="claude:search" content="A Muay Thai and boxing round timer for bag work and shadowboxing. Pick a style, level and round setup, then a boxing bell starts each round while a voice calls random combos like 1-2-3 or jab, cross, right kick, shown in huge text. Works like a gym interval timer with combo callouts, a 10 second clapper and rest countdown.">
+<meta name="claude:search" content="A Muay Thai and boxing training program for bag work and shadowboxing on an iPad. It moves you through levels and stages week by week, each workout adds new techniques round by round, you can preview every round's combos and how-to tips, then a bell, ring timer and voice call the combos. Looks like a premium fitness app with progress rings and a round timer.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#fff;--ink:#14161a;--mute:#5b6270;--line:#e2e4e9;--soft:#f4f5f7;--acc:#c8102e;--accSoft:#fcecef;--rest:#1d6b5e;--restSoft:#e8f4f1}
-body.boxing{--acc:#0b4f8a;--accSoft:#e8f0f8}
+:root{color-scheme:light;--bg:#f4f5f8;--card:#fff;--ink:#0e1116;--mute:#626a78;--faint:#9aa1ad;--line:#e5e7ec;--acc:#e11d48;--acc2:#fb7185;--accSoft:#fdebef;--rest:#0d9488;--restSoft:#e3f5f2;--warn:#ea7a00;--sh:0 1px 2px rgba(15,20,30,.05),0 10px 30px rgba(15,20,30,.07);--r:24px}
+body.boxing{--acc:#1d4ed8;--acc2:#60a5fa;--accSoft:#e9effe}
 *{box-sizing:border-box;min-width:0}
 html,body{background:var(--bg);color:var(--ink)}
 body{margin:0;font:16px/1.5 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
-h1,h2,.big,.timer,.mv,.styleBtn b{font-family:Oswald,Impact,"Arial Narrow",sans-serif}
+h1,h2,h3,.disp,.num{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.02em}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
-button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 [hidden]{display:none!important}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--sh)}
+.btn{min-height:52px;padding:0 22px;border-radius:16px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.pri{background:var(--acc);color:#fff;box-shadow:0 8px 20px color-mix(in srgb,var(--acc) 35%,transparent)}
+.btn.sec{background:var(--accSoft);color:var(--acc)}
+.btn.ghost{background:#eef0f3}
+.seg{display:flex;gap:4px;background:#e9ebef;border-radius:14px;padding:4px}
+.seg button{flex:1 1 0;min-height:44px;border-radius:11px;padding:0 14px;font-weight:500;color:var(--mute);white-space:nowrap}
+.seg button[aria-pressed=true]{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.lbl{font-size:13px;font-weight:600;color:var(--mute);margin:0 0 8px}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:6px 12px;background:#f0f2f5;font-weight:500;font-size:14px}
 
-/* setup */
-#setup{max-width:1100px;margin:0 auto;padding:28px 24px 40px}
-header h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 6px;font-weight:700}
-header p{margin:0 0 24px;color:var(--mute);font-size:17px}
-.styles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:24px}
-.styleBtn{text-align:left;border:3px solid var(--line);border-radius:18px;padding:22px 24px;background:var(--soft);display:grid;gap:6px;min-height:150px;align-content:end;position:relative;overflow:hidden}
-.styleBtn b{font-size:clamp(30px,4.4vw,48px);line-height:1;font-weight:700}
-.styleBtn span{color:var(--mute)}
-.styleBtn svg{position:absolute;right:14px;top:14px;width:84px;height:84px;opacity:.9}
-.styleBtn[aria-pressed=true]{border-color:var(--acc);background:var(--accSoft)}
-.styleBtn[aria-pressed=true] b{color:var(--acc)}
-.cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px}
-.card{border:1px solid var(--line);border-radius:18px;padding:20px;display:grid;gap:18px;align-content:start}
-.grp label,.grp .lbl{display:block;font-weight:600;margin-bottom:8px}
-.seg{display:flex;flex-wrap:wrap;gap:6px;background:var(--soft);border-radius:12px;padding:4px}
-.seg button{flex:1 1 0;min-height:44px;border-radius:9px;padding:0 12px;font-weight:500;color:var(--mute)}
-.seg button[aria-pressed=true]{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.14)}
+/* ---------- home ---------- */
+#home{max-width:1240px;margin:0 auto;padding:22px 24px 40px}
+.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Inter Tight";font-weight:800;font-size:22px;flex:1}
+.brand i{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--acc),var(--acc2));display:block}
+.top .seg{min-width:300px}
+.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;align-items:start}
+.hero{padding:30px;position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.hero:before{content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--acc2) 22%,transparent),transparent 70%)}
+.hero>*{position:relative}
+.eyebrow{color:var(--acc);font-weight:600;font-size:15px}
+.hero h1{font-size:clamp(34px,4.4vw,52px);line-height:1.03;margin:6px 0 10px;font-weight:800}
+.hero p{margin:0 0 18px;color:var(--mute);font-size:17px;max-width:46ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.actions .btn{min-width:150px}
+.ring{width:190px;height:190px;position:relative}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .trk{fill:none;stroke:#eef0f4;stroke-width:14}
+.ring .arc{fill:none;stroke:url(#g);stroke-width:14;stroke-linecap:round;transition:stroke-dashoffset .6s ease}
+.ring .in{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ring .in b{font-family:"Inter Tight";font-size:44px;font-weight:800;line-height:1}
+.ring .in span{color:var(--mute);font-size:14px}
+.path{padding:24px;margin-top:22px}
+.pathHead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.pathHead h2{margin:0;font-size:22px}
+.stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.stage{border-radius:18px;padding:16px;text-align:left;background:#f6f7f9;border:2px solid transparent;display:grid;gap:6px;align-content:start;min-height:150px}
+.stage[aria-current=true]{background:var(--accSoft);border-color:var(--acc)}
+.stage small{color:var(--mute);font-weight:600}
+.stage b{font-family:"Inter Tight";font-size:18px;line-height:1.15}
+.stage span{color:var(--mute);font-size:14px;line-height:1.35}
+.dots{display:flex;gap:5px;margin-top:auto;padding-top:6px}
+.dots i{width:22px;height:6px;border-radius:9px;background:#dcdfe5}
+.dots i.on{background:var(--acc)}
+.stage.done small{color:var(--rest)}
+.settings{padding:24px;display:grid;gap:18px}
+.settings h2{margin:0;font-size:22px}
 .step{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.step .lbl{margin:0}
-.step div{display:flex;align-items:center;gap:8px}
-.step button{width:48px;height:48px;border-radius:12px;background:var(--soft);font-size:24px;font-weight:600}
-.step output{font-family:Oswald,sans-serif;font-size:26px;min-width:72px;text-align:center}
-select{font:inherit;font-size:16px;min-height:44px;width:100%;border:1px solid var(--line);border-radius:10px;padding:0 10px;background:#fff;color:var(--ink)}
-.total{color:var(--mute);margin:0}
-.total b{color:var(--ink)}
-.preview{background:var(--accSoft);border-radius:14px;padding:16px;display:grid;gap:8px}
-.preview .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-height:52px}
-.preview .mv{font-size:30px}
-.preview small{color:var(--mute)}
-.ghost{min-height:44px;border-radius:12px;border:2px solid var(--acc);color:var(--acc);font-weight:600;padding:0 16px;justify-self:start}
-.go{width:100%;min-height:76px;border-radius:18px;background:var(--acc);color:#fff;font-family:Oswald,sans-serif;font-size:32px;font-weight:600;margin-top:22px;letter-spacing:.02em}
-.note{color:var(--mute);font-size:14px;margin:12px 0 0}
+.step div{display:flex;align-items:center;gap:6px}
+.step button{width:46px;height:46px;border-radius:14px;background:#f0f2f5;font-size:22px;font-weight:600}
+.step output{font-family:"Inter Tight";font-weight:700;font-size:24px;min-width:68px;text-align:center;font-variant-numeric:tabular-nums}
+.step .t{font-weight:600}
+select{font:inherit;font-size:16px;min-height:46px;width:100%;border:1px solid var(--line);border-radius:12px;padding:0 10px;background:#fff;color:var(--ink)}
+.hr{height:1px;background:var(--line)}
+.note{color:var(--mute);font-size:14px;margin:0}
 
-/* workout */
-#work{min-height:100vh;min-height:100dvh;display:grid;grid-template-rows:auto auto 1fr;padding:18px 24px 24px;gap:14px}
-.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.phase{font-family:Oswald,sans-serif;font-size:clamp(24px,3.4vw,36px);font-weight:600;line-height:1.1}
-.chip{border-radius:999px;padding:6px 14px;background:var(--accSoft);color:var(--acc);font-weight:600}
-.top .sp{flex:1}
-.ctl{min-height:52px;min-width:52px;padding:0 18px;border-radius:14px;background:var(--soft);font-weight:600}
-.ctl.end{color:#9b1c1c}
-.bar{height:12px;background:var(--soft);border-radius:99px;overflow:hidden}
-.bar i{display:block;height:100%;width:0;background:var(--acc);border-radius:99px;transition:width .2s linear}
-.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:20px;align-items:stretch}
-.clock{display:grid;place-content:center;text-align:center;border:1px solid var(--line);border-radius:24px;padding:12px}
-.timer{font-size:clamp(96px,17vw,220px);font-weight:600;line-height:.95;font-variant-numeric:tabular-nums}
-.clock small{color:var(--mute);font-size:18px}
-.combo{border-radius:24px;background:var(--accSoft);padding:24px;display:grid;align-content:center;gap:14px;text-align:center;cursor:pointer;position:relative}
-.combo .row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px;align-items:center}
-.mv{font-size:clamp(48px,9vw,140px);font-weight:600;line-height:1.05;color:var(--ink)}
-.mv.k{color:var(--acc)}
-.mv.d{font-size:.62em;border:3px solid var(--ink);border-radius:14px;padding:0 .35em;font-weight:500}
-.sep{font-family:Oswald,sans-serif;font-size:clamp(28px,4vw,56px);color:var(--mute)}
-.combo .names{font-size:clamp(18px,2.2vw,26px);color:var(--mute)}
-.combo .big{font-size:clamp(40px,6vw,84px);line-height:1.05;font-weight:600}
-.combo .hint{position:absolute;bottom:10px;left:0;right:0;font-size:13px;color:var(--mute)}
-.combo.pop{animation:pop .35s ease-out}
-@keyframes pop{from{transform:scale(.96);opacity:.4}to{transform:none;opacity:1}}
-body.rest .bar i{background:var(--rest)}
-body.rest .combo{background:var(--restSoft)}
-body.rest .phase,body.rest .timer{color:var(--rest)}
-body.warn .timer{color:var(--acc)}
-body.paused .timer{opacity:.4}
+/* ---------- preview ---------- */
+#preview{max-width:1000px;margin:0 auto;padding:18px 24px 120px}
+.pvTop{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:flex;align-items:center;gap:10px;padding:12px 0;flex-wrap:wrap}
+.pvTop h2{flex:1;margin:0;font-size:24px}
+.pvIntro{padding:24px;margin:8px 0 18px}
+.pvIntro h1{margin:4px 0 6px;font-size:clamp(28px,3.6vw,40px);line-height:1.05}
+.pvIntro p{margin:0;color:var(--mute)}
+.rnd{padding:22px;margin-bottom:14px}
+.rndHead{display:flex;gap:16px;align-items:center}
+.rndNo{width:56px;height:56px;border-radius:18px;background:var(--accSoft);color:var(--acc);display:grid;place-content:center;font-family:"Inter Tight";font-weight:800;font-size:24px;flex:none}
+.rndHead h3{margin:0;font-size:21px;line-height:1.15}
+.rndHead p{margin:2px 0 0;color:var(--mute)}
+.newT{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-top:16px}
+.tech{border-radius:16px;padding:14px 16px;background:#f7f8fa;border-left:4px solid var(--acc)}
+.tech b{display:block;font-family:"Inter Tight";font-size:17px}
+.tech p{margin:4px 0 0;font-size:14px;color:#3b414c}
+.tech p.x{color:var(--mute)}
+.tech p.x:before{content:"Avoid: ";font-weight:600;color:var(--warn)}
+.calls{margin-top:16px;display:grid;gap:6px}
+.call{display:flex;gap:12px;align-items:baseline;padding:8px 0;border-top:1px solid #f0f1f4}
+.call time{color:var(--faint);font-size:13px;font-variant-numeric:tabular-nums;width:38px;flex:none}
+.call .seq{display:flex;flex-wrap:wrap;gap:6px}
+.mini{font-weight:600;padding:2px 10px;border-radius:9px;background:#f0f2f5;font-size:15px}
+.mini.k{background:var(--accSoft);color:var(--acc)}
+.mini.d{background:#fff;border:1.5px dashed var(--faint);color:var(--mute)}
+.call.dr .seq{font-weight:600;color:var(--warn)}
+.more{color:var(--acc);font-weight:600;min-height:44px}
+.restRow{text-align:center;color:var(--rest);font-weight:600;margin:-4px 0 10px}
+.dock{position:fixed;left:0;right:0;bottom:0;padding:14px 24px calc(14px + env(safe-area-inset-bottom));background:color-mix(in srgb,#fff 90%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);display:flex;justify-content:center;gap:10px;z-index:6}
+.dock .btn{min-width:200px}
 
-/* done */
-#done{max-width:720px;margin:0 auto;padding:60px 24px;text-align:center}
-#done h2{font-size:52px;line-height:1.05;margin:0 0 10px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0}
-.stats div{border:1px solid var(--line);border-radius:16px;padding:16px}
-.stats b{display:block;font-family:Oswald,sans-serif;font-size:clamp(28px,5vw,40px);color:var(--acc);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
-.stats span{color:var(--mute)}
+/* ---------- workout ---------- */
+#work{min-height:100vh;min-height:100dvh;display:grid;grid-template-rows:auto 1fr;padding:18px 24px 22px;gap:16px}
+.wTop{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.wTop .ph{font-family:"Inter Tight";font-weight:800;font-size:clamp(22px,3vw,32px)}
+.wTop .focus{color:var(--acc);font-weight:600;font-size:17px;padding:6px 14px;background:var(--accSoft);border-radius:999px}
+.wTop .sp{flex:1}
+.wTop .btn{min-height:50px;padding:0 18px}
+.wTop .end{color:#b42318}
+.stageW{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:18px}
+.clock{display:grid;place-items:center;padding:20px;align-content:center;gap:12px}
+.bigRing{width:min(100%,46vh,440px);aspect-ratio:1;position:relative}
+.bigRing svg{width:100%;height:100%;transform:rotate(-90deg)}
+.bigRing .trk{fill:none;stroke:#eef0f4;stroke-width:10}
+.bigRing .arc{fill:none;stroke:var(--acc);stroke-width:10;stroke-linecap:round;transition:stroke-dashoffset .25s linear,stroke .3s}
+.bigRing .in{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.timer{font-family:"Inter Tight";font-weight:800;font-size:clamp(64px,11vw,150px);line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.bigRing .in span{color:var(--mute);font-weight:500}
+.roundDots{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.roundDots i{width:26px;height:8px;border-radius:9px;background:#e3e6eb}
+.roundDots i.on{background:var(--acc)}
+.roundDots i.cur{background:var(--acc2)}
+.combo{display:grid;align-content:center;gap:18px;padding:28px;text-align:center;cursor:pointer;position:relative;overflow:hidden}
+.combo .k1{color:var(--mute);font-weight:600}
+.cRow{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.mv{font-family:"Inter Tight";font-weight:800;font-size:clamp(44px,8.4vw,128px);line-height:1.02;padding:.06em .28em;border-radius:.22em;background:#f3f4f7;animation:up .45s cubic-bezier(.2,.8,.2,1) both}
+.mv.k{background:var(--accSoft);color:var(--acc)}
+.mv.d{background:#fff;border:3px dashed var(--faint);color:var(--mute);font-size:.7em}
+.cRow.small .mv{font-size:clamp(34px,6vw,84px)}
+.cBig{font-family:"Inter Tight";font-weight:800;font-size:clamp(36px,5.6vw,76px);line-height:1.05;animation:up .45s both}
+.cNames{color:var(--mute);font-size:clamp(17px,2vw,24px)}
+.cNew{justify-self:center;max-width:560px;border-radius:16px;background:#f7f8fa;padding:12px 16px;text-align:left;font-size:15px;color:#3b414c}
+.cNew b{color:var(--acc)}
+.cFoot{position:absolute;left:0;right:0;bottom:12px;font-size:13px;color:var(--faint)}
+@keyframes up{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+body.rest .bigRing .arc{stroke:var(--rest)}
+body.rest .wTop .focus{background:var(--restSoft);color:var(--rest)}
+body.rest .timer{color:var(--rest)}
+body.warn .timer{color:var(--warn)}
+body.warn .bigRing .arc{stroke:var(--warn)}
+body.paused .timer{opacity:.35}
 
-@media (max-width:820px) and (orientation:portrait){
-  .stage{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
-  .cols{grid-template-columns:minmax(0,1fr)}
-}
-@media (max-width:560px){.styles{grid-template-columns:minmax(0,1fr)}.styleBtn svg{width:64px;height:64px}#work{padding:12px}}
-@media (prefers-reduced-motion:reduce){.combo.pop{animation:none}.bar i{transition:none}}
+/* ---------- done ---------- */
+#done{max-width:820px;margin:0 auto;padding:50px 24px}
+.doneCard{padding:36px;text-align:center}
+.doneCard h1{font-size:clamp(36px,5vw,54px);margin:0 0 6px;line-height:1.05}
+.doneCard p{color:var(--mute);margin:0 0 24px;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:24px}
+.stats div{background:#f6f7f9;border-radius:18px;padding:18px 10px}
+.stats b{display:block;font-family:"Inter Tight";font-weight:800;font-size:clamp(28px,4vw,40px);color:var(--acc);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.stats span{color:var(--mute);font-size:14px}
+.unlock{border-radius:18px;background:var(--accSoft);padding:18px;margin-bottom:22px;text-align:left}
+.unlock b{font-family:"Inter Tight";font-size:20px}
+.loading{display:grid;place-content:center;min-height:60vh;color:var(--mute)}
+
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}.stages{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:820px) and (orientation:portrait){.stageW{grid-template-columns:minmax(0,1fr)}.bigRing{width:min(80vw,34vh)}}
+@media (max-width:560px){.hero{grid-template-columns:minmax(0,1fr)}.ring{width:150px;height:150px}.top .seg{min-width:0;width:100%}#work{padding:12px}.stats{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.mv,.cBig{animation:none}.ring .arc,.bigRing .arc{transition:none}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--acc2)"/><stop offset="1" stop-color="var(--acc)"/></linearGradient></defs></svg>
 
-<main id="setup">
-  <header>
-    <h1>Fight round trainer</h1>
-    <p>Random combos called out loud, a real round timer and the bell. Set it up, hit start, go to work.</p>
-  </header>
+<div class="loading" id="loading">Loading your program...</div>
 
-  <div class="styles">
-    <button class="styleBtn" id="st-muaythai" data-style="muaythai" aria-pressed="false">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#c8102e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="38" cy="16" r="8"/><path d="M40 25 44 52 30 86"/><path d="M44 52 70 44 94 30"/><path d="M41 32 24 42 28 26"/><path d="M42 32 58 36 54 22"/></g></svg>
-      <b>Muay Thai</b><span>Punches, kicks, knees, elbows, teeps</span>
-    </button>
-    <button class="styleBtn" id="st-boxing" data-style="boxing" aria-pressed="false">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#0b4f8a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M30 34c0-12 10-20 24-20s22 10 22 24v18c0 10-8 18-18 18H44c-8 0-14-6-14-14z"/><path d="M30 46h18c6 0 8 8 2 10"/><path d="M40 74v12h30V74"/></g></svg>
-      <b>Boxing</b><span>Numbered punches 1 to 6, body shots, defense</span>
-    </button>
+<main id="home" hidden>
+  <div class="top">
+    <div class="brand"><i></i>Fight round trainer</div>
+    <div class="seg" id="styleSeg"></div>
   </div>
-
-  <div class="cols">
-    <div class="card" id="opts"></div>
-    <div class="card">
-      <div id="steps" style="display:grid;gap:14px"></div>
-      <p class="total" id="total"></p>
-      <div class="grp">
-        <span class="lbl">Voice</span>
-        <div class="seg" id="voiceSeg"></div>
-      </div>
-      <div class="grp" id="voicePick">
-        <label for="voiceSel">Voice to use</label>
-        <select id="voiceSel"><option value="">Default voice</option></select>
-      </div>
-      <div class="preview">
-        <strong>Try a combo</strong>
-        <div class="row" id="pvRow"><small>Tap the button to hear a sample callout.</small></div>
-        <small id="pvNames"></small>
-        <button class="ghost" id="pvBtn">New sample combo</button>
-      </div>
+  <div class="layout">
+    <div>
+      <section class="card hero">
+        <div>
+          <div class="eyebrow" id="hEye"></div>
+          <h1 id="hTitle"></h1>
+          <p id="hGoal"></p>
+          <div class="meta" id="hMeta"></div>
+          <div class="actions">
+            <button class="btn pri" id="hStart">Start workout</button>
+            <button class="btn sec" id="hPreview">Preview workout</button>
+          </div>
+        </div>
+        <div class="ring" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><circle class="trk" cx="100" cy="100" r="86"/><circle class="arc" id="hArc" cx="100" cy="100" r="86" stroke-dasharray="540.4" stroke-dashoffset="540.4"/></svg>
+          <div class="in"><b id="hRingNum">0/3</b><span>sessions<br>this stage</span></div>
+        </div>
+      </section>
+      <section class="card path">
+        <div class="pathHead"><h2>Your path</h2><div class="seg" id="levelSeg" style="min-width:min(100%,420px)"></div></div>
+        <div class="stages" id="stages"></div>
+        <p class="note" style="margin-top:14px">Finish <span id="perStageTxt">3</span> workouts to complete a stage. You can tap any stage to train it.</p>
+      </section>
     </div>
+    <section class="card settings">
+      <h2>Workout settings</h2>
+      <div id="steps" style="display:grid;gap:12px"></div>
+      <div class="hr"></div>
+      <div id="segs" style="display:grid;gap:16px"></div>
+      <div id="voicePick"><p class="lbl"><label for="voiceSel">Voice</label></p><select id="voiceSel"><option value="">Default voice</option></select></div>
+      <button class="btn ghost" id="testVoice">Test the voice</button>
+      <p class="note">On iPad: turn the silent switch off and set Auto-Lock to Never so the screen stays on.</p>
+    </section>
   </div>
-
-  <button class="go" id="start">Start workout</button>
-  <p class="note">Tip for iPad: turn the silent switch off and set Settings, Display and Brightness, Auto-Lock to Never so the screen stays on during the session.</p>
 </main>
 
-<section id="work" hidden>
-  <div class="top">
-    <span class="phase" id="phase">Get ready</span>
-    <span class="chip" id="theme"></span>
-    <span class="sp"></span>
-    <button class="ctl" id="pause">Pause</button>
-    <button class="ctl" id="skip">Skip</button>
-    <button class="ctl end" id="end">End</button>
+<section id="preview" hidden>
+  <div class="pvTop">
+    <button class="btn ghost" id="pvBack">Back</button>
+    <h2>Workout preview</h2>
+    <button class="btn sec" id="pvShuffle">Reshuffle combos</button>
   </div>
-  <div class="bar"><i id="prog"></i></div>
-  <div class="stage">
-    <div class="clock"><div class="timer" id="timer">0:10</div><small id="clockSub"></small></div>
-    <div class="combo" id="combo" role="button" tabindex="0" aria-live="polite">
-      <div class="row" id="comboRow"></div>
-      <div class="names" id="comboNames"></div>
-      <div class="hint" id="comboHint">Tap to hear it again</div>
+  <div class="card pvIntro"><div class="eyebrow" id="pvEye"></div><h1 id="pvTitle"></h1><p id="pvGoal"></p></div>
+  <div id="pvRounds"></div>
+  <div class="dock"><button class="btn pri" id="pvStart">Start this workout</button></div>
+</section>
+
+<section id="work" hidden>
+  <div class="wTop">
+    <span class="ph" id="wPhase">Get ready</span>
+    <span class="focus" id="wFocus"></span>
+    <span class="sp"></span>
+    <button class="btn ghost" id="wPause">Pause</button>
+    <button class="btn ghost" id="wSkip">Skip</button>
+    <button class="btn ghost end" id="wEnd">End</button>
+  </div>
+  <div class="stageW">
+    <div class="card clock">
+      <div class="bigRing">
+        <svg viewBox="0 0 200 200"><circle class="trk" cx="100" cy="100" r="92"/><circle class="arc" id="wArc" cx="100" cy="100" r="92" stroke-dasharray="578" stroke-dashoffset="0"/></svg>
+        <div class="in"><div class="timer" id="wTimer">0:10</div><span id="wSub"></span></div>
+      </div>
+      <div class="roundDots" id="wDots"></div>
+    </div>
+    <div class="card combo" id="wCombo" role="button" tabindex="0" aria-live="polite">
+      <div class="k1" id="wK1"></div>
+      <div id="wMain"></div>
+      <div class="cNames" id="wNames"></div>
+      <div class="cNew" id="wNew" hidden></div>
+      <div class="cFoot" id="wFoot">Tap to hear it again</div>
     </div>
   </div>
 </section>
 
 <section id="done" hidden>
-  <h2>Workout done</h2>
-  <p style="color:var(--mute);font-size:18px">Good work. Shake it out, drink some water.</p>
-  <div class="stats" id="stats"></div>
-  <button class="go" id="again">Go again</button>
-  <button class="ghost" id="back" style="margin:16px auto 0;display:block">Change settings</button>
+  <div class="card doneCard">
+    <h1 id="dTitle">Workout done</h1>
+    <p id="dSub">Good work. Shake it out and drink some water.</p>
+    <div class="stats" id="dStats"></div>
+    <div class="unlock" id="dUnlock" hidden></div>
+    <div class="actions" style="justify-content:center">
+      <button class="btn pri" id="dNext">Back to my program</button>
+      <button class="btn sec" id="dAgain">Same workout again</button>
+    </div>
+  </div>
 </section>
 
 <script>
@@ -177,52 +270,86 @@ body.paused .timer{opacity:.4}
 const $=id=>document.getElementById(id);
 const now=()=>performance.now();
 const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=ri(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
 const mmss=s=>{s=Math.max(0,Math.ceil(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
-const KEY='fight-round-trainer';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const LEVELS=[['beginner','Beginner'],['intermediate','Intermediate'],['advanced','Advanced']];
+const LV={beginner:{gap:4.4,per:.9,rate:1},intermediate:{gap:3,per:.72,rate:1.08},advanced:{gap:2,per:.58,rate:1.16}};
+const PACE={slow:1.35,normal:1,fast:.78};
+
+/* ---------- saved state ---------- */
+const KEY='fight-round-trainer-v2';
 let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
-const S=Object.assign({style:'muaythai',level:'intermediate',pace:'normal',call:'numbers',stance:'orthodox',voice:'on',voiceName:'',rounds:3,roundLen:180,rest:60},saved);
+const S=Object.assign({style:'muaythai',level:'beginner',pace:'normal',call:'numbers',stance:'orthodox',voice:'on',voiceName:'',rounds:5,roundLen:120,rest:60,perStage:3,prog:{}},saved);
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const P=()=>{const k=S.style+'.'+S.level;if(!S.prog[k])S.prog[k]={stage:0,done:[0,0,0,0]};return S.prog[k]};
 
-/* ---------- settings UI ---------- */
-const GROUPS=[
-  {k:'level',label:'Level',opts:[['beginner','Beginner'],['intermediate','Intermediate'],['advanced','Advanced']]},
-  {k:'pace',label:'Callout pace',opts:[['slow','Slower'],['normal','Normal'],['fast','Faster']]},
-  {k:'call',label:'Call punches as',opts:[['numbers','Numbers (1-2-3)'],['names','Names (jab, cross)']]},
-  {k:'stance',label:'Stance',opts:[['orthodox','Orthodox'],['southpaw','Southpaw']]},
-];
-const STEPS=[
-  {k:'rounds',label:'Rounds',min:1,max:15,step:1,fmt:v=>v},
-  {k:'roundLen',label:'Round length',min:30,max:600,step:30,fmt:mmss},
-  {k:'rest',label:'Rest',min:15,max:180,step:15,fmt:mmss},
-];
-const seg=(k,opts)=>opts.map(([v,t])=>`<button data-k="${k}" data-v="${v}" aria-pressed="${S[k]===v}">${t}</button>`).join('');
-$('opts').innerHTML=GROUPS.map(g=>`<div class="grp"><span class="lbl">${g.label}</span><div class="seg">${seg(g.k,g.opts)}</div></div>`).join('');
-$('voiceSeg').innerHTML=seg('voice',[['on','Voice on'],['off','Beep only']]);
-$('steps').innerHTML=STEPS.map(s=>`<div class="step"><span class="lbl">${s.label}</span><div><button data-step="${s.k}" data-d="-1" aria-label="Less ${s.label}">&minus;</button><output id="o-${s.k}"></output><button data-step="${s.k}" data-d="1" aria-label="More ${s.label}">+</button></div></div>`).join('');
-
-function paint(){
-  document.body.classList.toggle('boxing',S.style==='boxing');
-  document.querySelectorAll('[data-style]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.style===S.style));
-  document.querySelectorAll('.seg [data-k]').forEach(b=>b.setAttribute('aria-pressed',S[b.dataset.k]===b.dataset.v));
-  STEPS.forEach(s=>$('o-'+s.k).textContent=s.fmt(S[s.k]));
-  const tot=S.rounds*S.roundLen+(S.rounds-1)*S.rest+10;
-  $('total').innerHTML=`Session: <b>${S.rounds} x ${mmss(S.roundLen)}</b> with ${mmss(S.rest)} rest, about <b>${Math.round(tot/60)} min</b> total.`;
-  $('voicePick').hidden=S.voice!=='on';
+/* ---------- data ---------- */
+const DATA={};
+let T={};
+function techs(){
+  T={};for(const t of DATA[S.style].techniques)T[t.id]=t;
 }
-document.addEventListener('click',e=>{
-  const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.style){S.style=b.dataset.style;save();paint();return}
-  if(b.dataset.k){S[b.dataset.k]=b.dataset.v;save();paint();return}
-  if(b.dataset.step){const s=STEPS.find(x=>x.k===b.dataset.step);S[s.k]=Math.min(s.max,Math.max(s.min,S[s.k]+s.step*+b.dataset.d));save();paint()}
-});
+const SWAP={Left:'Right',Right:'Left',left:'right',right:'left',L:'R',R:'L'};
+const flip=s=>S.stance==='southpaw'?String(s).replace(/\b(Left|Right|left|right|L|R)\b/g,m=>SWAP[m]):s;
+function tech(id){
+  const t=T[id]||{id,code:id,name:id,spoken:id,type:'punch'};
+  const isP=t.type==='punch'||t.type==='body';
+  const code=String(t.code).replace(/^(\d)b$/,'$1 body');
+  return {id,type:t.type,howto:t.howto,mistake:t.mistake,
+    show:flip(isP&&S.call==='names'?t.name:code),
+    sub:flip(isP&&S.call==='names'?code:t.name),
+    say:flip(isP&&S.call==='numbers'?(t.spoken||code):t.name).toLowerCase(),
+    name:flip(t.name)};
+}
+const cls=t=>t.type==='defense'||t.type==='move'?'d':/kick|teep|knee|elbow/.test(t.type)?'k':'';
 
-/* ---------- voice ---------- */
-let voices=[];
-const hasSpeech='speechSynthesis' in window;
+/* ---------- plan ---------- */
+let plan=null;
+function stageData(){return DATA[S.style].levels[S.level].stages[P().stage]}
+function buildPlan(){
+  const st=stageData(),B=st.blocks,N=S.rounds,len=S.roundLen,lv=LV[S.level],pace=PACE[S.pace];
+  const idx=[];
+  for(let i=0;i<N;i++)idx.push(N>=B.length?Math.min(i,B.length-1):(N===1?B.length-1:Math.round(i*(B.length-1)/(N-1))));
+  const prevStage=P().stage>0?DATA[S.style].levels[S.level].stages[P().stage-1]:null;
+  let covered=-1;
+  const rounds=idx.map((bi,r)=>{
+    const b=B[bi],review=r>=B.length;
+    const newIds=[];
+    if(!review)for(let k=covered+1;k<=bi;k++)for(const id of B[k].new||[])if(!newIds.includes(id))newIds.push(id);
+    covered=Math.max(covered,bi);
+    let main=review?B.flatMap(x=>x.combos):b.combos.slice();
+    let back=B.slice(0,bi).flatMap(x=>x.combos);
+    if(!back.length&&prevStage&&bi>0)back=prevStage.blocks.at(-1).combos;
+    const drills=shuffle(b.drills||[]);
+    let bagM=[],bagB=[];
+    const next=()=>{
+      if(back.length&&Math.random()<.2){if(!bagB.length)bagB=shuffle(back);return bagB.pop()}
+      if(!bagM.length)bagM=shuffle(main);return bagM.pop();
+    };
+    const ev=[];let t=5,lastKey='';
+    while(t<len-3){
+      if(t>=len-10.5&&t<len-8.5){t=len-8.5;continue}
+      if(drills.length&&t>len*.35&&t<len-16&&Math.random()<.5){
+        const d=drills.pop();ev.push({at:t,drill:d.say,secs:d.seconds||10});t+=(d.seconds||10)+2;continue;
+      }
+      let c=next();if(c.join()===lastKey)c=next();lastKey=c.join();
+      ev.push({at:t,ids:c});
+      t+=(lv.gap+c.length*lv.per)*pace;
+    }
+    return {n:r+1,focus:review?'Stage review':b.focus,tip:review?'Mix everything from this stage.':b.tip,newIds,ev};
+  });
+  plan={stage:P().stage,title:st.title,goal:st.goal,rounds,key:S.style+S.level+P().stage+N+len+S.pace};
+  return plan;
+}
+const freshPlan=()=>(!plan||plan.key!==S.style+S.level+P().stage+S.rounds+S.roundLen+S.pace)?buildPlan():plan;
+
+/* ---------- voice and sound ---------- */
+let voices=[];const hasSpeech='speechSynthesis' in window;
 function loadVoices(){
   if(!hasSpeech)return;
   voices=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));
-  $('voiceSel').innerHTML='<option value="">Default voice</option>'+voices.map(v=>{const o=document.createElement('option');o.value=v.name;o.textContent=v.name+' ('+v.lang+')';if(v.name===S.voiceName)o.selected=true;return o.outerHTML}).join('');
+  $('voiceSel').innerHTML='<option value="">Default voice</option>'+voices.map(v=>`<option value="${esc(v.name)}"${v.name===S.voiceName?' selected':''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('');
 }
 if(hasSpeech){loadVoices();speechSynthesis.addEventListener?.('voiceschanged',loadVoices)}
 $('voiceSel').addEventListener('change',e=>{S.voiceName=e.target.value;save()});
@@ -230,240 +357,150 @@ function say(text,rate){
   if(S.voice!=='on'||!hasSpeech||!text)return;
   try{
     if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel();
-    const u=new SpeechSynthesisUtterance(text);
-    const v=voices.find(v=>v.name===S.voiceName);if(v)u.voice=v;
-    u.lang=v?v.lang:'en-US';
-    u.rate=rate||({beginner:1,intermediate:1.08,advanced:1.18})[S.level];
-    u.volume=1;
-    speechSynthesis.speak(u);
+    const u=new SpeechSynthesisUtterance(text),v=voices.find(v=>v.name===S.voiceName);
+    if(v)u.voice=v;u.lang=v?v.lang:'en-US';u.rate=rate||LV[S.level].rate;speechSynthesis.speak(u);
   }catch(e){}
 }
-
-/* ---------- sounds ---------- */
 let ac,master;
-function audio(){
-  try{
-    if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=.9;master.connect(ac.destination)}
-    if(ac.state==='suspended')ac.resume();
-  }catch(e){}
-  return ac;
-}
+function audio(){try{if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=.9;master.connect(ac.destination)}if(ac.state==='suspended')ac.resume()}catch(e){}return ac}
 function strike(t,len,vol){
   [[1,1],[2.01,.45],[2.76,.5],[5.4,.22],[8.93,.12]].forEach(([r,g])=>{
-    const o=ac.createOscillator(),a=ac.createGain();
-    o.frequency.value=640*r;
-    a.gain.setValueAtTime(0,t);
-    a.gain.linearRampToValueAtTime(g*vol,t+.004);
-    a.gain.exponentialRampToValueAtTime(.0001,t+len/Math.sqrt(r));
+    const o=ac.createOscillator(),a=ac.createGain();o.frequency.value=640*r;
+    a.gain.setValueAtTime(0,t);a.gain.linearRampToValueAtTime(g*vol,t+.004);a.gain.exponentialRampToValueAtTime(.0001,t+len/Math.sqrt(r));
     o.connect(a);a.connect(master);o.start(t);o.stop(t+len+.05);
   });
 }
-function bell(n,gap){if(!audio())return;const t=ac.currentTime+.02;for(let i=0;i<n;i++)strike(t+i*(gap||.42),n>1?1.2:2.6,.45)}
+function bell(n){if(!audio())return;const t=ac.currentTime+.02;for(let i=0;i<n;i++)strike(t+i*.42,n>1?1.2:2.6,.45)}
 function clack(t){
   const n=Math.floor(ac.sampleRate*.05),b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0);
   for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/n,4);
   const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();
-  s.buffer=b;f.type='bandpass';f.frequency.value=1900;f.Q.value=1.4;g.gain.value=2.2;
-  s.connect(f);f.connect(g);g.connect(master);s.start(t);
+  s.buffer=b;f.type='bandpass';f.frequency.value=1900;f.Q.value=1.4;g.gain.value=2.2;s.connect(f);f.connect(g);g.connect(master);s.start(t);
 }
 function clapper(){if(!audio())return;const t=ac.currentTime+.02;[0,.2,.4].forEach(d=>clack(t+d))}
-function beep(f,d){
-  if(!audio())return;const t=ac.currentTime+.01,o=ac.createOscillator(),a=ac.createGain();
-  o.type='triangle';o.frequency.value=f||880;
-  a.gain.setValueAtTime(.0001,t);a.gain.exponentialRampToValueAtTime(.5,t+.01);a.gain.exponentialRampToValueAtTime(.0001,t+(d||.18));
-  o.connect(a);a.connect(master);o.start(t);o.stop(t+(d||.18)+.05);
-}
+function beep(f){if(!audio())return;const t=ac.currentTime+.01,o=ac.createOscillator(),a=ac.createGain();o.type='triangle';o.frequency.value=f||880;a.gain.setValueAtTime(.0001,t);a.gain.exponentialRampToValueAtTime(.5,t+.01);a.gain.exponentialRampToValueAtTime(.0001,t+.18);o.connect(a);a.connect(master);o.start(t);o.stop(t+.25)}
 
-/* ---------- moves and combos ---------- */
-const LV={beginner:{i:0,min:2,max:3,gap:4.2,per:.85},intermediate:{i:1,min:2,max:4,gap:2.8,per:.7},advanced:{i:2,min:3,max:6,gap:1.7,per:.58}};
-const PACE={slow:1.35,normal:1,fast:.75};
-const NUM=['','one','two','three','four','five','six'];
-function moves(){
-  const lead=S.stance==='orthodox'?'Left':'Right',rear=lead==='Left'?'Right':'Left',L=lead[0],R=rear[0];
-  const p=(c,n,s,lv,t)=>({c,n,s,lv,t:t||'p',sp:NUM[c]});
-  const m=[
-    p('1','Jab','l',0),p('2','Cross','r',0),p('3','Hook','l',0),p('4','Rear hook','r',0),
-    p('5','Uppercut','l',1),p('6','Rear uppercut','r',1),
-    {c:'2 body',n:'Body cross',s:'r',lv:1,t:'b',sp:'two body'},
-    {c:'3 body',n:'Body hook',s:'l',lv:1,t:'b',sp:'three body'},
-    {c:'Slip',n:'Slip',s:'',lv:1,t:'d'},
-    {c:'Roll',n:'Roll',s:'',lv:1,t:'d'},
-    {c:'Pull',n:'Pull back',s:'',lv:2,t:'d'},
-  ];
-  if(S.style==='boxing'){
-    m.push({c:'Parry',n:'Parry',s:'',lv:1,t:'d'},{c:'4 body',n:'Rear body hook',s:'r',lv:2,t:'b',sp:'four body'});
-  }else{
-    m.push(
-      {c:R+' kick',n:rear+' kick',s:'r',lv:0,t:'k'},
-      {c:L+' kick',n:lead+' kick',s:'l',lv:0,t:'k'},
-      {c:L+' teep',n:lead+' teep',s:'l',lv:0,t:'t'},
-      {c:R+' teep',n:rear+' teep',s:'r',lv:1,t:'t'},
-      {c:R+' knee',n:rear+' knee',s:'r',lv:0,t:'n'},
-      {c:L+' knee',n:lead+' knee',s:'l',lv:1,t:'n'},
-      {c:R+' elbow',n:rear+' elbow',s:'r',lv:1,t:'e'},
-      {c:L+' elbow',n:lead+' elbow',s:'l',lv:1,t:'e'},
-      {c:'Check',n:'Check kick',s:'',lv:1,t:'d'},
-      {c:'Block',n:'Block',s:'',lv:0,t:'d'},
-    );
-  }
-  return m.map(x=>Object.assign({sp:x.n.toLowerCase()},x,{sp:x.sp||x.n.toLowerCase()}));
+/* ---------- home ---------- */
+const STEPS=[
+  {k:'rounds',label:'Rounds',min:1,max:12,step:1,fmt:v=>v},
+  {k:'roundLen',label:'Round length',min:30,max:300,step:30,fmt:mmss},
+  {k:'rest',label:'Rest',min:15,max:180,step:15,fmt:mmss},
+  {k:'perStage',label:'Workouts per stage',min:1,max:8,step:1,fmt:v=>v},
+];
+const SEGS=[
+  {k:'pace',label:'Callout pace',opts:[['slow','Slower'],['normal','Normal'],['fast','Faster']]},
+  {k:'call',label:'Call punches as',opts:[['numbers','1-2-3'],['names','Jab, cross']]},
+  {k:'stance',label:'Stance',opts:[['orthodox','Orthodox'],['southpaw','Southpaw']]},
+  {k:'voice',label:'Callouts',opts:[['on','Voice'],['off','Beep only']]},
+];
+const seg=(k,opts)=>opts.map(([v,t])=>`<button data-k="${k}" data-v="${v}" aria-pressed="${S[k]===v}">${t}</button>`).join('');
+$('styleSeg').innerHTML=seg('style',[['muaythai','Muay Thai'],['boxing','Boxing']]);
+$('levelSeg').innerHTML=seg('level',LEVELS);
+$('steps').innerHTML=STEPS.map(s=>`<div class="step"><span class="t">${s.label}</span><div><button data-step="${s.k}" data-d="-1" aria-label="Less">&minus;</button><output id="o-${s.k}"></output><button data-step="${s.k}" data-d="1" aria-label="More">+</button></div></div>`).join('');
+$('segs').innerHTML=SEGS.map(g=>`<div><p class="lbl">${g.label}</p><div class="seg">${seg(g.k,g.opts)}</div></div>`).join('');
+
+function paint(){
+  document.body.classList.toggle('boxing',S.style==='boxing');
+  techs();
+  document.querySelectorAll('.seg [data-k]').forEach(b=>b.setAttribute('aria-pressed',S[b.dataset.k]===b.dataset.v));
+  STEPS.forEach(s=>$('o-'+s.k).textContent=s.fmt(S[s.k]));
+  $('voicePick').hidden=$('testVoice').hidden=S.voice!=='on';
+  const p=P(),lvName=LEVELS.find(l=>l[0]===S.level)[1],st=stageData(),done=Math.min(p.done[p.stage],S.perStage);
+  $('hEye').textContent=`${S.style==='boxing'?'Boxing':'Muay Thai'} · ${lvName} · Stage ${p.stage+1} of 4`;
+  $('hTitle').textContent=st.title;
+  $('hGoal').textContent=st.goal;
+  const tot=S.rounds*S.roundLen+(S.rounds-1)*S.rest+10;
+  $('hMeta').innerHTML=[`${S.rounds} rounds`,`${mmss(S.roundLen)} each`,`${mmss(S.rest)} rest`,`about ${Math.round(tot/60)} min`].map(x=>`<span class="pill">${x}</span>`).join('');
+  $('hRingNum').textContent=done+'/'+S.perStage;
+  $('hArc').style.strokeDashoffset=540.4*(1-done/S.perStage);
+  $('perStageTxt').textContent=S.perStage;
+  $('stages').innerHTML=DATA[S.style].levels[S.level].stages.map((s,i)=>{
+    const d=Math.min(p.done[i],S.perStage),complete=d>=S.perStage;
+    return `<button class="stage${complete?' done':''}" data-stage="${i}" aria-current="${i===p.stage}"><small>Stage ${i+1}${complete?' · complete':''}</small><b>${esc(s.title)}</b><span>${esc(s.goal)}</span><div class="dots">${Array.from({length:S.perStage},(_,j)=>`<i class="${j<d?'on':''}"></i>`).join('')}</div></button>`;
+  }).join('');
 }
-const THEMES={
-  boxing:[
-    {n:'Mixed combos',lv:0,w:{},tip:'Hands back to the face after every combo.'},
-    {n:'Jab work',lv:0,w:{'1':4},tip:'Snap the jab and bring it straight back.'},
-    {n:'Body work',lv:1,w:{b:5},tip:'Bend the knees, do not lean in.'},
-    {n:'Hooks and uppercuts',lv:0,w:{'3':3,'4':3,'5':3,'6':3},tip:'Turn the hips, stay compact.'},
-    {n:'Defense and counter',lv:1,def:true,w:{d:3},tip:'Move the head, then fire back.'},
-    {n:'Speed bursts',lv:1,burst:true,w:{},tip:'Sharp combos and all-out bursts.'},
-  ],
-  muaythai:[
-    {n:'Mixed combos',lv:0,w:{},tip:'Finish strong, reset your guard.'},
-    {n:'Punch to kick',lv:0,endKick:true,w:{},tip:'Hands set up the kick. Turn the hip over.'},
-    {n:'Teeps and range',lv:0,w:{t:5},tip:'Teep to the belly, keep your distance.'},
-    {n:'Knees and elbows',lv:1,w:{n:4,e:4},tip:'Close range. Short and sharp.'},
-    {n:'Defense and counter',lv:1,def:true,w:{d:3},tip:'Check or block, then answer right away.'},
-    {n:'Power kicks',lv:0,w:{k:5},tip:'Full rotation, shin through the target.'},
-    {n:'Speed bursts',lv:1,burst:true,w:{},tip:'Sharp combos and all-out bursts.'},
-  ],
-};
-const BURSTS={
-  boxing:['Burst! Fast straight punches','Ten body shots, go','Double jab cross, nonstop','Hooks only, fast','Slip and roll, move your head'],
-  muaythai:['Burst! Fast straight punches','Ten rear kicks, go','Ten knees, go','Five teeps, go','Elbows only, fast','Switch kicks, go'],
-};
-function pick(arr,wf){
-  const w=arr.map(wf);const sum=w.reduce((a,b)=>a+b,0);if(!sum)return null;
-  let r=Math.random()*sum;for(let i=0;i<arr.length;i++){r-=w[i];if(r<=0)return arr[i]}return arr[arr.length-1];
-}
-/* classic gym combos: numbers are punches, l/r + k(kick) t(teep) n(knee) e(elbow) are lead/rear */
-const CLASSIC={
-  boxing:[[0,'1 2'],[0,'1 1 2'],[0,'1 2 3'],[0,'1 2 3 2'],[0,'2 3 2'],[0,'1 2 1 2'],[1,'1 2 5 2'],[1,'1 6 3 2'],[1,'3 2 3'],[1,'1 2 3body'],[1,'1 2 Slip 2'],[2,'1 2 Roll 3 2'],[2,'1 1 2 3 4'],[2,'Slip 2 3 2']],
-  muaythai:[[0,'1 2 rk'],[0,'1 rk'],[0,'1 2 3 rk'],[0,'lt 1 2'],[0,'1 2 rn'],[0,'2 3 rk'],[1,'1 2 lk'],[1,'1 2 3 re'],[1,'1 2 lt'],[1,'Check 2 3 rk'],[1,'1 2 rn le'],[1,'Block 1 2 rk'],[2,'1 2 3 2 rk'],[2,'1 2 le re rn'],[2,'Check rk lk']],
-};
-function classic(theme){
-  const lv=LV[S.level],ms=moves(),list=CLASSIC[S.style].filter(([l])=>l<=lv.i);
-  const T={k:'k',t:'t',n:'n',e:'e'};
-  const [,str]=list[ri(0,list.length-1)];
-  const seq=str.split(' ').map(tok=>{
-    const m=tok.match(/^([lr])([ktne])$/);
-    if(m)return ms.find(x=>x.t===T[m[2]]&&x.s===m[1]);
-    if(tok==='3body')return ms.find(x=>x.c==='3 body');
-    return ms.find(x=>x.c===tok);
-  });
-  return seq.every(Boolean)?seq:null;
-}
-const recent=[];
-function gen(theme){
-  const lv=LV[S.level],pool=moves().filter(m=>m.lv<=lv.i);
-  if(!theme.endKick&&!theme.def&&Object.keys(theme.w).length===0&&Math.random()<[.5,.3,.2][lv.i]){
-    const c=classic(theme);
-    if(c&&!recent.includes(c.map(m=>m.c).join())){recent.push(c.map(m=>m.c).join());if(recent.length>10)recent.shift();return c}
-  }
-  let best=null;
-  for(let tries=0;tries<8;tries++){
-    const len=ri(lv.min,lv.max),seq=[];
-    if(theme.def&&Math.random()<.7)seq.push(pick(pool.filter(m=>m.t==='d'),()=>1));
-    while(seq.length<len){
-      const i=seq.length,prev=seq[i-1],last=i===len-1;
-      const nx=pick(pool,m=>{
-        let w=theme.w[m.c]??theme.w[m.t]??1;
-        if(m.t==='d'){ if(!prev||prev.t==='d'||last||lv.i===0)return 0; w*=theme.def?1:.35 }
-        if(m.t==='k'){ if(!last)return 0; w*=theme.endKick?6:1.6 }
-        else if(theme.endKick&&last&&S.style==='muaythai')return 0;
-        if(m.t==='t'&&i>0&&!last)return 0;
-        if((m.t==='n'||m.t==='e')&&i===0&&lv.i===0)return 0;
-        if(prev&&prev.c===m.c&&m.c!=='1')return 0;
-        if(prev&&prev.s&&m.s===prev.s)w*=(m.c==='1'&&prev.c==='1')?.7:.22;
-        if(i===0)w*=m.c==='1'?6:m.t==='t'?1.6:m.c==='2'?1.2:.5;
-        if(prev&&prev.t==='d'&&m.s==='r')w*=2;
-        return w;
-      });
-      if(!nx)break;
-      seq.push(nx);
-    }
-    best=seq;
-    if(!recent.includes(seq.map(m=>m.c).join()))break;
-  }
-  recent.push(best.map(m=>m.c).join());if(recent.length>10)recent.shift();
-  return best;
-}
-const spoken=seq=>seq.map(m=>S.call==='numbers'?m.sp:m.n.toLowerCase()).join(', ');
-const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-function comboHTML(seq){
-  return seq.map(m=>{
-    const label=S.call==='names'&&m.t==='p'?m.n:m.c;
-    const cls=m.t==='d'?'mv d':(m.t==='k'||m.t==='t'||m.t==='n'||m.t==='e')?'mv k':'mv';
-    return `<span class="${cls}">${esc(label)}</span>`;
-  }).join('<span class="sep">-</span>');
-}
-const namesLine=seq=>seq.map(m=>S.call==='names'&&m.t==='p'?m.c:m.n).join(', ');
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.k){S[b.dataset.k]=b.dataset.v;save();paint();return}
+  if(b.dataset.step){const s=STEPS.find(x=>x.k===b.dataset.step);S[s.k]=Math.min(s.max,Math.max(s.min,S[s.k]+s.step*+b.dataset.d));save();paint();return}
+  if(b.dataset.stage){P().stage=+b.dataset.stage;save();paint();return}
+});
+$('testVoice').addEventListener('click',()=>{audio();techs();const b=stageData().blocks[0].combos[0];say(b.map(id=>tech(id).say).join(', '))});
+function show(id){['loading','home','preview','work','done'].forEach(x=>$(x).hidden=x!==id);window.scrollTo(0,0)}
 
 /* ---------- preview ---------- */
-$('pvBtn').addEventListener('click',()=>{
-  audio();
-  const th=THEMES[S.style][0],seq=gen(th);
-  $('pvRow').innerHTML=comboHTML(seq);$('pvNames').textContent=namesLine(seq);
-  say(spoken(seq));
-});
+const chipsMini=ids=>ids.map(id=>{const t=tech(id);return `<span class="mini ${cls(t)}">${esc(t.show)}</span>`}).join('');
+function renderPreview(){
+  const pl=freshPlan(),lvName=LEVELS.find(l=>l[0]===S.level)[1];
+  $('pvEye').textContent=`${S.style==='boxing'?'Boxing':'Muay Thai'} · ${lvName} · Stage ${pl.stage+1}`;
+  $('pvTitle').textContent=pl.title;
+  $('pvGoal').textContent=`${pl.goal} ${S.rounds} rounds of ${mmss(S.roundLen)} with ${mmss(S.rest)} rest.`;
+  $('pvRounds').innerHTML=pl.rounds.map((r,i)=>{
+    const calls=r.ev.map(e=>`<div class="call${e.drill?' dr':''}"><time>${mmss(e.at)}</time><div class="seq">${e.drill?esc(e.drill)+` (${e.secs} s)`:chipsMini(e.ids)}</div></div>`);
+    const shown=calls.slice(0,6).join(''),rest=calls.slice(6).join('');
+    return `${i?`<div class="restRow">${mmss(S.rest)} rest</div>`:''}<article class="card rnd">
+      <div class="rndHead"><div class="rndNo">${r.n}</div><div><h3>${esc(r.focus)}</h3><p>${esc(r.tip)}</p></div></div>
+      ${r.newIds.length?`<div class="newT">${r.newIds.map(id=>{const t=tech(id);return `<div class="tech"><b>New: ${esc(t.name)}</b>${t.howto?`<p>${esc(t.howto)}</p>`:''}${t.mistake?`<p class="x">${esc(t.mistake)}</p>`:''}</div>`}).join('')}</div>`:''}
+      <div class="calls">${shown}${rest?`<div hidden>${rest}</div><button class="more" data-more>Show all ${calls.length} callouts</button>`:''}</div>
+    </article>`;
+  }).join('');
+  show('preview');
+}
+$('pvRounds').addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(b){b.previousElementSibling.hidden=false;b.remove()}});
+$('hPreview').addEventListener('click',renderPreview);
+$('pvShuffle').addEventListener('click',()=>{buildPlan();const y=scrollY;renderPreview();scrollTo(0,y)});
+$('pvBack').addEventListener('click',()=>{paint();show('home')});
 
 /* ---------- workout engine ---------- */
-let ph=null,plan=[],timer=null,paused=false,pausedAt=0,wake=null,stats={combos:0,bursts:0,secs:0},current='';
-function makePlan(){
-  const list=THEMES[S.style].filter(t=>t.lv<=LV[S.level].i);
-  plan=[list[0]];
-  for(let r=1;r<S.rounds;r++){let t;do{t=list[ri(0,list.length-1)]}while(list.length>1&&t===plan[r-1]);plan.push(t)}
+let ph=null,timer=null,paused=false,pausedAt=0,wake=null,stats={},current='';
+const ARC=578;
+function setDots(){
+  $('wDots').innerHTML=plan.rounds.map((r,i)=>{const n=i+1,c=ph&&ph.round;return `<i class="${n<c||(n===c&&ph.name==='rest')?'on':n===c&&ph.name==='round'?'cur':''}"></i>`}).join('');
 }
-function show(id){['setup','work','done'].forEach(x=>$(x).hidden=x!==id);window.scrollTo(0,0)}
-function setCombo(html,names,speak){
-  const c=$('combo');
-  $('comboRow').innerHTML=html;$('comboNames').textContent=names||'';current=speak||'';
-  $('comboHint').hidden=!speak;
-  c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop');
+function showCall(k1,mainHTML,names,speak,newHTML){
+  $('wK1').textContent=k1;$('wMain').innerHTML=mainHTML;$('wNames').textContent=names||'';
+  $('wNew').hidden=!newHTML;$('wNew').innerHTML=newHTML||'';
+  current=speak||'';$('wFoot').hidden=!speak;
 }
+function bigChips(ids){
+  const ts=ids.map(tech);
+  return {html:`<div class="cRow${ts.length>3?' small':''}">${ts.map((t,i)=>`<span class="mv ${cls(t)}" style="animation-delay:${i*70}ms">${esc(t.show)}</span>`).join('')}</div>`,names:ts.map(t=>t.sub).join(', '),say:ts.map(t=>t.say).join(', ')};
+}
+const newLine=r=>r.newIds.length?r.newIds.map(id=>{const t=tech(id);return `<b>New: ${esc(t.name)}.</b> ${esc(t.howto||'')}`}).join('<br>'):'';
 function phase(name,dur,round){
-  ph={name,dur,round,end:now()+dur*1000,next:Infinity,beeped:0,warned:false,said:false};
-  document.body.classList.toggle('rest',name!=='round');
-  document.body.classList.remove('warn');
-  const th=plan[(name==='round'?round:round+1)-1]||plan[0];
-  $('theme').textContent=th.n;
+  ph={name,dur,round,end:now()+dur*1000,i:0,beeped:0,warned:false,said:false,start:now()};
+  document.body.classList.toggle('rest',name!=='round');document.body.classList.remove('warn');
+  const r=plan.rounds[(name==='round'?round:round+1)-1];
+  $('wFocus').textContent=r.focus;
   if(name==='ready'){
-    $('phase').textContent='Get ready';$('clockSub').textContent='Round 1 of '+S.rounds;
-    setCombo(`<span class="big">Round 1: ${esc(th.n)}</span>`,th.tip,'');
-    say('Get ready. Round one. '+th.n,1);
+    $('wPhase').textContent='Get ready';$('wSub').textContent='Round 1 of '+plan.rounds.length;
+    showCall('First up',`<div class="cBig">${esc(r.focus)}</div>`,r.tip,'',newLine(r));
+    say('Get ready. Round one. '+r.focus,1);
   }else if(name==='rest'){
-    $('phase').textContent='Rest';$('clockSub').textContent='Next: round '+(round+1)+' of '+S.rounds;
-    setCombo(`<span class="big">Next: ${esc(th.n)}</span>`,th.tip,'');
-    setTimeout(()=>{if(ph&&ph.name==='rest')say('Rest. Next round, '+th.n,1)},1600);
+    $('wPhase').textContent='Rest';$('wSub').textContent='Next: round '+(round+1);
+    showCall('Next round',`<div class="cBig">${esc(r.focus)}</div>`,r.tip,'',newLine(r));
+    setTimeout(()=>{if(ph&&ph.name==='rest')say('Rest. Next round, '+r.focus,1)},1600);
   }else{
-    $('phase').textContent='Round '+round+' of '+S.rounds;$('clockSub').textContent=th.tip;
-    setCombo(`<span class="big">${esc(th.n)}</span>`,'Fight!','');
+    $('wPhase').textContent='Round '+round+' of '+plan.rounds.length;$('wSub').textContent=r.tip;
+    showCall('Round '+round,`<div class="cBig">${esc(r.focus)}</div>`,'Fight!','',newLine(r));
     bell(3);
-    setTimeout(()=>{if(ph&&ph.name==='round'&&!paused)say('Round '+round+'. '+th.n,1)},1300);
-    ph.next=now()+4200;
+    setTimeout(()=>{if(ph&&ph.name==='round'&&!paused)say('Round '+round+'. '+r.focus,1)},1300);
   }
+  setDots();
 }
-function callNext(){
-  const th=plan[ph.round-1],lv=LV[S.level],pace=PACE[S.pace];
-  const chance=lv.i===0?0:th.burst?.3:.1;
-  if(Math.random()<chance&&ph.end-now()>16000){
-    const b=BURSTS[S.style][ri(0,BURSTS[S.style].length-1)];
-    setCombo(`<span class="big">${esc(b)}</span>`,'10 seconds, all out',b);
-    say(b);stats.bursts++;
-    ph.next=now()+10000;return;
-  }
-  const seq=gen(th);
-  setCombo(comboHTML(seq),namesLine(seq),spoken(seq));
-  say(spoken(seq));stats.combos++;
-  ph.next=now()+(lv.gap+seq.length*lv.per)*pace*1000;
+function fire(e){
+  if(e.drill){showCall('Drill',`<div class="cBig">${esc(e.drill)}</div>`,e.secs+' seconds, all out',e.drill);say(e.drill);stats.drills++;return}
+  const c=bigChips(e.ids);showCall('Combo',c.html,c.names,c.say);say(c.say);stats.combos++;
 }
 function tick(){
   if(!ph||paused)return;
-  const left=(ph.end-now())/1000;
-  $('timer').textContent=mmss(left);
-  $('prog').style.width=Math.min(100,(1-left/ph.dur)*100)+'%';
+  const left=(ph.end-now())/1000,el=ph.dur-left;
+  $('wTimer').textContent=mmss(left);
+  $('wArc').style.strokeDashoffset=ARC*Math.min(1,Math.max(0,el/ph.dur));
   if(ph.name==='round'){
-    if(!ph.warned&&left<=10&&ph.dur>20){ph.warned=true;document.body.classList.add('warn');clapper();ph.next=Math.max(ph.next,now()+900);setTimeout(()=>{if(ph&&ph.name==='round')say('Ten seconds! Finish strong',1.1)},650)}
-    if(now()>=ph.next&&left>2.5)callNext();
+    const r=plan.rounds[ph.round-1];
+    while(ph.i<r.ev.length&&r.ev[ph.i].at<=el){if(left>2)fire(r.ev[ph.i]);ph.i++}
+    if(!ph.warned&&left<=10&&ph.dur>20){ph.warned=true;document.body.classList.add('warn');clapper();setTimeout(()=>{if(ph&&ph.name==='round')say('Ten seconds! Finish strong',1.1)},650)}
   }else{
     const s=Math.ceil(left);
     if(s<=3&&s>=1&&ph.beeped!==s){ph.beeped=s;beep(s===1?1320:880)}
@@ -473,55 +510,71 @@ function tick(){
 }
 function advance(){
   const p=ph;
-  if(p.name==='round')stats.secs+=p.dur;
+  if(p.name==='round'){stats.secs+=p.dur;stats.rounds++}
   if(p.name==='ready')phase('round',S.roundLen,1);
-  else if(p.name==='round'){
-    if(p.round>=S.rounds){bell(1);finish();}
-    else{bell(1);phase('rest',S.rest,p.round)}
-  }else phase('round',S.roundLen,p.round+1);
+  else if(p.name==='round'){bell(1);if(p.round>=plan.rounds.length)finish(true);else phase('rest',S.rest,p.round)}
+  else phase('round',S.roundLen,p.round+1);
 }
 async function keepAwake(){try{wake=await navigator.wakeLock?.request('screen')}catch(e){wake=null}}
 function start(){
   audio();
   if(hasSpeech){try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}}
-  keepAwake();
-  stats={combos:0,bursts:0,secs:0};paused=false;setPauseLabel();
-  makePlan();show('work');
-  phase('ready',10,0);
+  keepAwake();freshPlan();
+  stats={combos:0,drills:0,secs:0,rounds:0};paused=false;setPause();
+  show('work');phase('ready',10,0);
   clearInterval(timer);timer=setInterval(tick,100);tick();
 }
-function finish(){
-  clearInterval(timer);ph=null;
-  try{wake?.release()}catch(e){}
-  setTimeout(()=>say('Workout complete. Great job.',1),1400);
-  $('stats').innerHTML=[[mmss(Math.round(stats.secs)),'time worked'],[stats.combos,'combos called'],[stats.bursts,'bursts']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+function finish(full){
+  clearInterval(timer);
+  const p=P(),before=p.done[p.stage];
+  const counts=full||stats.secs>=.8*S.rounds*S.roundLen;
+  if(counts){p.done[p.stage]++;save()}
+  ph=null;try{wake?.release()}catch(e){}
   document.body.classList.remove('rest','warn','paused');
+  $('dTitle').textContent=counts?'Workout done':'Workout ended';
+  $('dSub').textContent=counts?'Good work. Shake it out and drink some water.':'Ended early, so this one does not count toward your stage.';
+  $('dStats').innerHTML=[[mmss(Math.round(stats.secs)),'time worked'],[stats.rounds+'/'+plan.rounds.length,'rounds'],[stats.combos+stats.drills,'callouts']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+  const u=$('dUnlock');u.hidden=true;
+  if(counts){
+    const d=p.done[p.stage];
+    if(d>=S.perStage&&before<S.perStage){
+      const lastStage=p.stage>=3,li=LEVELS.findIndex(l=>l[0]===S.level);
+      u.hidden=false;
+      u.innerHTML=lastStage?`<b>${esc(LEVELS[li][1])} complete.</b><br>${li<2?`You are ready for ${LEVELS[li+1][1]}. Switch level on the home screen when you feel ready.`:'You finished the whole program. Keep sharpening any stage you like.'}`
+        :`<b>Stage ${p.stage+1} complete.</b><br>Next up: Stage ${p.stage+2}, ${esc(DATA[S.style].levels[S.level].stages[p.stage+1].title)}. It is now your current stage.`;
+      if(!lastStage){p.stage++;save()}
+    }else if(d<S.perStage){u.hidden=false;u.innerHTML=`<b>${d} of ${S.perStage} workouts done</b> for this stage.`}
+  }
+  setTimeout(()=>say(counts?'Workout complete. Great job.':'Workout ended.',1),1200);
+  plan=null;
   show('done');
 }
-function setPauseLabel(){$('pause').textContent=paused?'Resume':'Pause';document.body.classList.toggle('paused',paused)}
-$('start').addEventListener('click',start);
-$('again').addEventListener('click',start);
-$('back').addEventListener('click',()=>show('setup'));
-$('pause').addEventListener('click',()=>{
+function setPause(){$('wPause').textContent=paused?'Resume':'Pause';document.body.classList.toggle('paused',paused)}
+$('hStart').addEventListener('click',()=>{plan=null;start()});
+$('pvStart').addEventListener('click',start);
+$('dAgain').addEventListener('click',()=>{plan=null;start()});
+$('dNext').addEventListener('click',()=>{paint();show('home')});
+$('wPause').addEventListener('click',()=>{
   if(!ph)return;
-  if(!paused){paused=true;pausedAt=now();if(hasSpeech)speechSynthesis.cancel();}
-  else{const d=now()-pausedAt;ph.end+=d;ph.next+=d;paused=false;audio()}
-  setPauseLabel();
+  if(!paused){paused=true;pausedAt=now();if(hasSpeech)speechSynthesis.cancel()}
+  else{ph.end+=now()-pausedAt;paused=false;audio()}
+  setPause();
 });
-$('skip').addEventListener('click',()=>{if(!ph)return;if(paused){paused=false;setPauseLabel()}if(ph.name==='round')ph.dur=Math.max(0,ph.dur-(ph.end-now())/1000);ph.end=now();tick()});
+$('wSkip').addEventListener('click',()=>{if(!ph)return;if(paused){paused=false;setPause()}if(ph.name==='round')ph.dur=Math.max(0,ph.dur-(ph.end-now())/1000);ph.end=now();tick()});
 let endArm=0;
-$('end').addEventListener('click',()=>{
-  if(now()-endArm<3000){if(ph&&ph.name==='round')stats.secs+=Math.max(0,ph.dur-(ph.end-now())/1000);if(hasSpeech)speechSynthesis.cancel();finish();$('end').textContent='End';return}
-  endArm=now();$('end').textContent='Tap again to end';
-  setTimeout(()=>{$('end').textContent='End'},3000);
+$('wEnd').addEventListener('click',()=>{
+  if(now()-endArm<3000){if(ph&&ph.name==='round')stats.secs+=Math.max(0,ph.dur-(ph.end-now())/1000);if(hasSpeech)speechSynthesis.cancel();$('wEnd').textContent='End';finish(false);return}
+  endArm=now();$('wEnd').textContent='Tap again to end';setTimeout(()=>{$('wEnd').textContent='End'},3000);
 });
 const repeat=()=>{if(current)say(current)};
-$('combo').addEventListener('click',repeat);
-$('combo').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();repeat()}});
-document.addEventListener('keydown',e=>{if($('work').hidden)return;if(e.key==='p'||e.key==='P')$('pause').click()});
+$('wCombo').addEventListener('click',repeat);
+$('wCombo').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();repeat()}});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&ph){keepAwake();audio()}});
 
-paint();
+/* ---------- boot ---------- */
+Promise.all(['muaythai','boxing'].map(s=>fetch('data/'+s+'.json').then(r=>{if(!r.ok)throw new Error(s);return r.json()}).then(j=>DATA[s]=j)))
+  .then(()=>{paint();show('home')})
+  .catch(()=>{$('loading').textContent='Could not load the drill library. Reload the page to try again.'});
 }
 </script>
 </body>

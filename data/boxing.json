@@ -1,0 +1,3868 @@
+{
+ "sources": [
+  {
+   "title": "The 5 Basic Yet Effective Combinations All Boxers Need To Know (Evolve MMA)",
+   "url": "https://evolve-mma.com/blog/the-5-basic-yet-effective-combinations-all-boxers-need-to-know/",
+   "takeaway": "The 1-2 is the first combination taught in the gym and the foundation every later combo builds on."
+  },
+  {
+   "title": "15 Basic Boxing Combinations You Should Master First (Evolve MMA)",
+   "url": "https://evolve-mma.com/blog/15-basic-boxing-combinations-you-should-master-first",
+   "takeaway": "After the 1-2, beginners progress to the double jab cross (1-1-2) and the jab cross lead hook (1-2-3)."
+  },
+  {
+   "title": "7 Basic Boxing Combinations (ExpertBoxing)",
+   "url": "https://expertboxing.com/7-basic-boxing-combinations",
+   "takeaway": "Core list runs 1-2, 1-2-3, 1-2-3-2, then 1-2-5-2, drilled until they can be thrown moving in any direction."
+  },
+  {
+   "title": "Basic Boxing Punches for Beginners (CUNY Home Fitness)",
+   "url": "https://pressbooks.cuny.edu/homefitness/chapter/basic-boxing-punches-for-beginners/",
+   "takeaway": "Stance and guard come first, and the jab is taught first because it needs the least body rotation, followed by cross, hook, uppercut."
+  },
+  {
+   "title": "Shadowboxing Combinations for Beginners (CUNY Home Fitness)",
+   "url": "https://pressbooks.cuny.edu/homefitness/chapter/shadowboxing-combinations-for-beginners/",
+   "takeaway": "Beginners should practice short two to three punch patterns slowly, adding the hook at reduced speed until comfortable."
+  },
+  {
+   "title": "England Boxing Coaching Handbook Part 1",
+   "url": "https://www.englandboxing.org/wp-content/uploads/2022/03/EB_Boxing-Coaching-Handbook-Part-1_v8-002.pdf",
+   "takeaway": "Coaching content is organized as stance, guard and footwork, then punches and defences, then padwork, shadow boxing and sparring."
+  },
+  {
+   "title": "Boxing 101: 3-Punch Combos and Beginner Heavy Bag Workouts (FightCamp)",
+   "url": "https://blog.joinfightcamp.com/training/boxing-101-3-punch-combos/",
+   "takeaway": "Beginners should focus on two and three punch combos, with short rounds and clean technique before volume."
+  },
+  {
+   "title": "Boxing Base: Slips and Combos / Rolls and Combos workouts (FightCamp)",
+   "url": "https://meals.joinfightcamp.com/workouts/boxing-base-rolls-and-combos-workout-60",
+   "takeaway": "Intermediate rounds alternate slip and roll sequences with punch combos, and pro rounds chain slips, rolls and step-backs into power punches."
+  },
+  {
+   "title": "How To Slip Punches / 7 Best Focus Mitt Drills (ExpertBoxing)",
+   "url": "https://expertboxing.com/7-best-boxing-focus-mitt-drills",
+   "takeaway": "Defense is drilled by calling a defensive move and then an immediate counter, so the boxer learns to defend and counter together."
+  },
+  {
+   "title": "5 Boxing Counter Combinations and 10 Pull-Back Combinations (Evolve MMA)",
+   "url": "https://evolve-mma.com/blog/5-boxing-counter-combinations-you-can-add-to-your-game/",
+   "takeaway": "Advanced counters include rolling under a hook into body and head hooks, and pull-back counters with the rear hand."
+  },
+  {
+   "title": "What makes a punch combination deadly? (ExpertBoxing)",
+   "url": "https://expertboxing.com/how-to-throw-killer-punch-combinations",
+   "takeaway": "Advanced combos use jab feints as setups and add back-steps or pivots around the hook to create angles."
+  },
+  {
+   "title": "3 Advanced Boxing Combos with Footwork and Defense (Hotsuit)",
+   "url": "https://www.hotsuit.com/en-cn/blogs/news/3-advanced-boxing-combos-with-footwork-defense",
+   "takeaway": "Advanced drills include jab, cross, slip, cross and jab, cross, pivot, hook to get offline and attack from new angles."
+  },
+  {
+   "title": "Top 5 Beginner Boxing Mistakes / 5 Common Punching Mistakes (ExpertBoxing, Evolve MMA)",
+   "url": "https://expertboxing.com/top-5-beginner-boxing-mistakes",
+   "takeaway": "The most common faults are dropping the hand after the jab, the lead hand falling on the cross, and the rear hand dropping on the lead hook."
+  },
+  {
+   "title": "Heavy Bag Combinations (Legends Boxing)",
+   "url": "https://legendsboxing.com/blog/heavy-bag-combinations",
+   "takeaway": "Beginners do 3 to 5 rounds of bag work and add rounds gradually, since three good rounds beat ten sloppy ones."
+  }
+ ],
+ "techniques": [
+  {
+   "id": "jab",
+   "code": "1",
+   "name": "Jab",
+   "spoken": "one",
+   "side": "lead",
+   "type": "punch",
+   "howto": "Snap the lead hand straight out from your guard, turning the fist over at the end, and bring it straight back to your chin.",
+   "mistake": "Dropping the jab hand on the way back, leaving the chin open to a counter."
+  },
+  {
+   "id": "cross",
+   "code": "2",
+   "name": "Cross",
+   "spoken": "two",
+   "side": "rear",
+   "type": "punch",
+   "howto": "Drive off the rear foot, rotate hips and shoulders, and fire the rear hand straight down the middle.",
+   "mistake": "Letting the lead hand fall away from the face as the cross goes out."
+  },
+  {
+   "id": "lead_hook",
+   "code": "3",
+   "name": "Lead hook",
+   "spoken": "three",
+   "side": "lead",
+   "type": "punch",
+   "howto": "Pivot the lead foot and turn the hips, keeping the elbow at shoulder height and the arm bent near ninety degrees.",
+   "mistake": "Dropping the rear hand from the chin while throwing the hook."
+  },
+  {
+   "id": "rear_hook",
+   "code": "4",
+   "name": "Rear hook",
+   "spoken": "four",
+   "side": "rear",
+   "type": "punch",
+   "howto": "Turn the rear hip and shoulder through, keeping the arm bent and the lead hand glued to your face.",
+   "mistake": "Winding the arm back before throwing, which telegraphs the punch."
+  },
+  {
+   "id": "lead_upper",
+   "code": "5",
+   "name": "Lead uppercut",
+   "spoken": "five",
+   "side": "lead",
+   "type": "punch",
+   "howto": "Dip slightly to the lead side and drive up from the legs, palm facing you, fist rising under the chin line.",
+   "mistake": "Dropping the hand low to wind it up instead of lifting from the legs."
+  },
+  {
+   "id": "rear_upper",
+   "code": "6",
+   "name": "Rear uppercut",
+   "spoken": "six",
+   "side": "rear",
+   "type": "punch",
+   "howto": "Dip to the rear side, then turn the rear hip up and through, keeping the punch short and tight.",
+   "mistake": "Leaning too far forward and over the front foot, losing balance."
+  },
+  {
+   "id": "jab_body",
+   "code": "1b",
+   "name": "Jab to the body",
+   "spoken": "one body",
+   "side": "lead",
+   "type": "body",
+   "howto": "Bend the knees to drop level and jab to the solar plexus, keeping the rear hand at the chin.",
+   "mistake": "Bending at the waist instead of the knees, dropping the head forward."
+  },
+  {
+   "id": "cross_body",
+   "code": "2b",
+   "name": "Cross to the body",
+   "spoken": "two body",
+   "side": "rear",
+   "type": "body",
+   "howto": "Drop your level with the legs and drive the rear hand straight into the stomach, head off the center line.",
+   "mistake": "Reaching down with the arm instead of lowering the whole body."
+  },
+  {
+   "id": "lead_hook_body",
+   "code": "3b",
+   "name": "Lead hook to the body",
+   "spoken": "three body",
+   "side": "lead",
+   "type": "body",
+   "howto": "Dip to the lead side and turn the hip, ripping the hook into the ribs or liver with the elbow close to the body.",
+   "mistake": "Swinging wide from too far away so the hook loses power."
+  },
+  {
+   "id": "rear_hook_body",
+   "code": "4b",
+   "name": "Rear hook to the body",
+   "spoken": "four body",
+   "side": "rear",
+   "type": "body",
+   "howto": "Dip slightly and turn the rear hip through, digging the hook into the ribs while the lead hand guards the face.",
+   "mistake": "Dropping the lead hand while bending down for the shot."
+  },
+  {
+   "id": "slip",
+   "code": "slip",
+   "name": "Slip",
+   "spoken": "slip",
+   "side": "none",
+   "type": "defense",
+   "howto": "Turn the shoulders and shift the head just off the center line by bending at the knees, eyes forward.",
+   "mistake": "Leaning too far and dropping the eyes, which leaves you off balance."
+  },
+  {
+   "id": "roll",
+   "code": "roll",
+   "name": "Roll",
+   "spoken": "roll",
+   "side": "none",
+   "type": "defense",
+   "howto": "Bend the knees and move the head in a U shape under the hook, coming up on the other side with hands high.",
+   "mistake": "Ducking straight down at the waist instead of bending the knees."
+  },
+  {
+   "id": "pull",
+   "code": "pull",
+   "name": "Pull back",
+   "spoken": "pull",
+   "side": "none",
+   "type": "defense",
+   "howto": "Shift weight onto the rear foot and lean the head back just out of range, then return ready to counter.",
+   "mistake": "Lifting the chin while pulling back."
+  },
+  {
+   "id": "parry",
+   "code": "parry",
+   "name": "Parry",
+   "spoken": "parry",
+   "side": "none",
+   "type": "defense",
+   "howto": "Use a small, quick tap of the rear palm to redirect the jab, then return the hand to the face.",
+   "mistake": "Reaching out too far to meet the punch, opening yourself up."
+  },
+  {
+   "id": "block",
+   "code": "block",
+   "name": "Block",
+   "spoken": "block",
+   "side": "none",
+   "type": "defense",
+   "howto": "Raise the gloves tight to the head with elbows in, and brace so the punch lands on gloves and forearms.",
+   "mistake": "Closing the eyes and turning away while blocking."
+  },
+  {
+   "id": "step_back",
+   "code": "back",
+   "name": "Step back",
+   "spoken": "back",
+   "side": "none",
+   "type": "move",
+   "howto": "Push off the lead foot and step the rear foot back first, keeping your stance width and guard up.",
+   "mistake": "Crossing the feet or bringing them together while stepping."
+  },
+  {
+   "id": "pivot",
+   "code": "pivot",
+   "name": "Pivot",
+   "spoken": "pivot",
+   "side": "none",
+   "type": "move",
+   "howto": "Turn on the ball of the lead foot and swing the rear foot around to take a new angle, hands up.",
+   "mistake": "Pivoting on the heel or on the rear foot, which keeps you in front of the opponent."
+  },
+  {
+   "id": "feint",
+   "code": "feint",
+   "name": "Feint",
+   "spoken": "feint",
+   "side": "none",
+   "type": "move",
+   "howto": "Show a quick fake punch with a short shoulder or hand twitch to draw a reaction, then attack the opening.",
+   "mistake": "Making the feint too big and slow so it looks fake or leaves you open."
+  }
+ ],
+ "levels": {
+  "beginner": {
+   "stages": [
+    {
+     "title": "Jab and cross",
+     "goal": "Build the stance, the jab, and the one-two with hands returning to the guard every time.",
+     "blocks": [
+      {
+       "focus": "Jab only",
+       "tip": "Snap it out, snap it back to the chin.",
+       "new": [
+        "jab",
+        "step_back"
+       ],
+       "combos": [
+        [
+         "jab"
+        ],
+        [
+         "jab",
+         "jab"
+        ],
+        [
+         "jab",
+         "jab",
+         "jab"
+        ],
+        [
+         "jab",
+         "step_back"
+        ],
+        [
+         "jab",
+         "jab",
+         "step_back"
+        ],
+        [
+         "step_back",
+         "jab"
+        ],
+        [
+         "jab",
+         "step_back",
+         "jab"
+        ],
+        [
+         "step_back",
+         "jab",
+         "jab"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Add the cross",
+       "tip": "Turn the back foot and hip on the two.",
+       "new": [
+        "cross"
+       ],
+       "combos": [
+        [
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "jab"
+        ],
+        [
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back"
+        ],
+        [
+         "jab"
+        ],
+        [
+         "step_back",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab"
+        ],
+        [
+         "jab",
+         "step_back",
+         "cross"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Double jab rhythm",
+       "tip": "Two jabs, same speed, hands back fast.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "jab"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "jab"
+        ],
+        [
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "step_back"
+        ],
+        [
+         "jab",
+         "cross",
+         "jab"
+        ],
+        [
+         "step_back",
+         "jab",
+         "jab"
+        ],
+        [
+         "jab",
+         "step_back",
+         "jab"
+        ],
+        [
+         "cross"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Punch and move out",
+       "tip": "After the last punch, step back with your guard up.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "step_back"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back"
+        ],
+        [
+         "jab",
+         "jab",
+         "step_back"
+        ],
+        [
+         "step_back",
+         "jab"
+        ],
+        [
+         "step_back",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "step_back",
+         "jab"
+        ],
+        [
+         "jab",
+         "step_back",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Review: jab and cross",
+       "tip": "Clean and relaxed, mix every combo you learned.",
+       "new": [],
+       "combos": [
+        [
+         "jab"
+        ],
+        [
+         "jab",
+         "jab"
+        ],
+        [
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "jab"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back"
+        ],
+        [
+         "step_back",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "jab"
+        ],
+        [
+         "jab",
+         "step_back",
+         "cross"
+        ],
+        [
+         "cross"
+        ]
+       ],
+       "drills": []
+      }
+     ]
+    },
+    {
+     "title": "Lead hook",
+     "goal": "Add the lead hook and learn the classic one-two-three.",
+     "blocks": [
+      {
+       "focus": "Lead hook",
+       "tip": "Pivot the front foot, elbow at shoulder height.",
+       "new": [
+        "lead_hook"
+       ],
+       "combos": [
+        [
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "jab",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "step_back"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "step_back"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "The one-two-three",
+       "tip": "The cross sets up the hook, keep the right hand home.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "cross"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Hook off the jab",
+       "tip": "Jab, then turn the same hand into the hook.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "jab",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "step_back"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "step_back",
+         "jab",
+         "lead_hook"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Hook and cross finish",
+       "tip": "After the hook, the cross comes straight down the middle.",
+       "new": [],
+       "combos": [
+        [
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "cross",
+         "step_back"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Review: straights and lead hook",
+       "tip": "Mix them up, hands back after every combo.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back"
+        ],
+        [
+         "step_back",
+         "jab",
+         "cross"
+        ]
+       ],
+       "drills": []
+      }
+     ]
+    },
+    {
+     "title": "Rear hook",
+     "goal": "Add the rear hook and flow between straights and hooks on both sides.",
+     "blocks": [
+      {
+       "focus": "Rear hook",
+       "tip": "Turn the back hip through, lead hand stays on the face.",
+       "new": [
+        "rear_hook"
+       ],
+       "combos": [
+        [
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "jab",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "lead_hook",
+         "rear_hook",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "rear_hook",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "rear_hook",
+         "step_back"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Ten slow hooks, three four, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Double hooks",
+       "tip": "Short hooks, stay in your stance.",
+       "new": [],
+       "combos": [
+        [
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "lead_hook",
+         "rear_hook",
+         "lead_hook"
+        ],
+        [
+         "rear_hook",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "rear_hook",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "rear_hook",
+         "step_back"
+        ],
+        [
+         "jab",
+         "rear_hook",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Fast hooks, three four, nonstop, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Straights into hooks",
+       "tip": "Long punches first, short punches second.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "jab",
+         "rear_hook"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "rear_hook"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Fast one two, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Hooks into straights",
+       "tip": "Close range hooks, then straight back out.",
+       "new": [],
+       "combos": [
+        [
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "rear_hook",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "rear_hook",
+         "jab"
+        ],
+        [
+         "lead_hook",
+         "cross",
+         "step_back"
+        ],
+        [
+         "rear_hook",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "rear_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Jab, step back, repeat, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Review: all four punches",
+       "tip": "Every punch returns to the guard.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "rear_hook",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "rear_hook"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "step_back"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Nonstop one two, go",
+         "seconds": 15
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Simple defense: block and slip",
+     "goal": "Learn to block and slip, then punch straight back.",
+     "blocks": [
+      {
+       "focus": "Block",
+       "tip": "Gloves tight to the head, eyes open.",
+       "new": [
+        "block"
+       ],
+       "combos": [
+        [
+         "block",
+         "cross"
+        ],
+        [
+         "block",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "block"
+        ],
+        [
+         "block",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "block",
+         "cross"
+        ],
+        [
+         "block",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "block",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "block"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Hands up, block and shell, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Slip",
+       "tip": "Bend the knees, move the head just off the line.",
+       "new": [
+        "slip"
+       ],
+       "combos": [
+        [
+         "slip",
+         "cross"
+        ],
+        [
+         "jab",
+         "slip"
+        ],
+        [
+         "slip",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "slip"
+        ],
+        [
+         "slip",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "slip",
+         "cross"
+        ],
+        [
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "slip",
+         "lead_hook",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Slip slip slip, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Defend then counter",
+       "tip": "Defense first, then punch back right away.",
+       "new": [],
+       "combos": [
+        [
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "block",
+         "jab",
+         "cross"
+        ],
+        [
+         "slip",
+         "jab",
+         "cross"
+        ],
+        [
+         "block",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "slip",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "block",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "slip"
+        ],
+        [
+         "jab",
+         "cross",
+         "block"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Fast one two, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Punch, defend, punch",
+       "tip": "Finish every combo with your guard or a slip.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "slip",
+         "cross"
+        ],
+        [
+         "jab",
+         "block",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "slip"
+        ],
+        [
+         "lead_hook",
+         "cross",
+         "block"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "slip"
+        ],
+        [
+         "jab",
+         "block",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "slip",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "slip"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Ten fast jab cross, go",
+         "seconds": 10
+        },
+        {
+         "say": "Block and shell, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Review: beginner graduation",
+       "tip": "Mix punches and defense, stay relaxed.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross"
+        ],
+        [
+         "slip",
+         "cross"
+        ],
+        [
+         "block",
+         "jab",
+         "cross"
+        ],
+        [
+         "slip",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "slip",
+         "cross"
+        ],
+        [
+         "rear_hook",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back"
+        ],
+        [
+         "jab",
+         "block",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Nonstop one two, go",
+         "seconds": 15
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "intermediate": {
+   "stages": [
+    {
+     "title": "Uppercuts",
+     "goal": "Add both uppercuts and blend them into straight and hook combos.",
+     "blocks": [
+      {
+       "focus": "Lead uppercut",
+       "tip": "Dip to the lead side and lift from the legs.",
+       "new": [
+        "lead_upper"
+       ],
+       "combos": [
+        [
+         "jab",
+         "lead_upper"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper"
+        ],
+        [
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "lead_upper"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "lead_upper",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "cross",
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "lead_upper",
+         "lead_hook",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Ten slow lead uppercuts, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Rear uppercut",
+       "tip": "Short and tight, turn the back hip.",
+       "new": [
+        "rear_upper"
+       ],
+       "combos": [
+        [
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "rear_upper"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "rear_upper"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_upper"
+        ],
+        [
+         "rear_upper",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "rear_upper"
+        ],
+        [
+         "lead_upper",
+         "rear_upper"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Fast uppercuts, five six, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Uppercut and hook pairs",
+       "tip": "Uppercut opens the guard, hook finishes.",
+       "new": [],
+       "combos": [
+        [
+         "lead_upper",
+         "lead_hook"
+        ],
+        [
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "lead_upper",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "lead_upper",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "rear_hook"
+        ],
+        [
+         "rear_upper",
+         "lead_hook",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Fast hooks and uppercuts, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Long to short",
+       "tip": "Straights at range, then step in with uppercuts.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_upper"
+        ],
+        [
+         "jab",
+         "jab",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "rear_upper"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "rear_upper"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "rear_upper",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Ten fast one two, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Review: all six punches",
+       "tip": "Every punch has a reason, flow side to side.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "lead_upper",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_upper"
+        ],
+        [
+         "rear_upper",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "lead_upper"
+        ],
+        [
+         "cross",
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "rear_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Nonstop uppercuts, go",
+         "seconds": 15
+        },
+        {
+         "say": "Nonstop one two, go",
+         "seconds": 15
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Body shots",
+     "goal": "Change levels with the legs and mix body and head.",
+     "blocks": [
+      {
+       "focus": "Jab and cross to the body",
+       "tip": "Bend the knees, not the waist.",
+       "new": [
+        "jab_body",
+        "cross_body"
+       ],
+       "combos": [
+        [
+         "jab",
+         "cross_body"
+        ],
+        [
+         "jab_body",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab_body",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross_body",
+         "lead_hook"
+        ],
+        [
+         "jab_body",
+         "cross_body"
+        ],
+        [
+         "cross_body",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "jab_body"
+        ],
+        [
+         "jab_body",
+         "jab",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Body jabs, level change, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Hooks to the body",
+       "tip": "Dip and turn, dig it into the ribs.",
+       "new": [
+        "lead_hook_body",
+        "rear_hook_body"
+       ],
+       "combos": [
+        [
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook_body"
+        ],
+        [
+         "lead_hook_body",
+         "cross"
+        ],
+        [
+         "rear_hook_body",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "lead_hook_body",
+         "cross"
+        ],
+        [
+         "lead_hook_body",
+         "rear_hook_body"
+        ],
+        [
+         "jab",
+         "jab",
+         "lead_hook_body"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Body hooks, nonstop, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Body then head",
+       "tip": "Go downstairs, then come back up top.",
+       "new": [],
+       "combos": [
+        [
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "jab_body",
+         "cross"
+        ],
+        [
+         "cross_body",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross_body",
+         "lead_hook"
+        ],
+        [
+         "lead_hook_body",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "rear_hook_body",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "lead_hook_body",
+         "rear_upper",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Ten fast one two, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Head then body",
+       "tip": "Bring the guard up, then rip the body.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook_body"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "cross_body"
+        ],
+        [
+         "lead_hook",
+         "lead_hook_body"
+        ],
+        [
+         "jab",
+         "jab",
+         "lead_hook_body"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_hook_body"
+        ],
+        [
+         "lead_upper",
+         "cross",
+         "lead_hook_body"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross_body"
+        ],
+        [
+         "lead_hook",
+         "rear_hook_body",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Uppercut, body hook, repeat, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Review: level changes",
+       "tip": "Mix head and body in every combo.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook_body"
+        ],
+        [
+         "jab_body",
+         "cross"
+        ],
+        [
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross_body",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "rear_hook_body",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "lead_hook_body",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab_body",
+         "cross"
+        ],
+        [
+         "lead_hook_body",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "cross_body"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Nonstop body shots, go",
+         "seconds": 15
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Slips and rolls with counters",
+     "goal": "Defend in the pocket and come back with sharp counters.",
+     "blocks": [
+      {
+       "focus": "Slip and counter",
+       "tip": "Slip outside the jab, counter right away.",
+       "new": [],
+       "combos": [
+        [
+         "slip",
+         "cross"
+        ],
+        [
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "slip",
+         "cross"
+        ],
+        [
+         "slip",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "slip",
+         "jab_body",
+         "cross"
+        ],
+        [
+         "jab",
+         "slip",
+         "cross"
+        ],
+        [
+         "slip",
+         "cross",
+         "lead_hook_body"
+        ],
+        [
+         "jab",
+         "cross",
+         "slip"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Slip slip, two, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Roll under the hook",
+       "tip": "U shape under the hook, hands high.",
+       "new": [
+        "roll"
+       ],
+       "combos": [
+        [
+         "roll",
+         "lead_hook"
+        ],
+        [
+         "roll",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "roll"
+        ],
+        [
+         "roll",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "roll"
+        ],
+        [
+         "roll",
+         "rear_hook",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "roll",
+         "cross"
+        ],
+        [
+         "roll",
+         "lead_hook_body",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Roll left, roll right, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Pull counter",
+       "tip": "Lean back off the rear foot, fire the cross.",
+       "new": [
+        "pull"
+       ],
+       "combos": [
+        [
+         "pull",
+         "cross"
+        ],
+        [
+         "jab",
+         "pull",
+         "cross"
+        ],
+        [
+         "pull",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "pull",
+         "cross"
+        ],
+        [
+         "pull",
+         "jab",
+         "cross"
+        ],
+        [
+         "pull",
+         "cross",
+         "lead_hook_body"
+        ],
+        [
+         "jab",
+         "pull",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "pull",
+         "cross_body",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Pull back, two, repeat, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Defend in the combo",
+       "tip": "Punch, defend, punch back without stopping.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "slip",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "roll",
+         "cross"
+        ],
+        [
+         "jab",
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "roll",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "pull",
+         "cross"
+        ],
+        [
+         "cross",
+         "roll",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "roll"
+        ],
+        [
+         "slip",
+         "roll",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Slip, roll, counter, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Review: counters",
+       "tip": "Defense creates the opening, punch through it.",
+       "new": [],
+       "combos": [
+        [
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "roll",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "pull",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "slip",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "roll",
+         "cross"
+        ],
+        [
+         "slip",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "pull",
+         "cross",
+         "lead_hook_body"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "roll"
+        ],
+        [
+         "roll",
+         "rear_hook",
+         "lead_hook"
+        ],
+        [
+         "slip",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Nonstop slip and counter, go",
+         "seconds": 15
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Parry, step back and range",
+     "goal": "Control range with parries and footwork, then counter.",
+     "blocks": [
+      {
+       "focus": "Parry and counter",
+       "tip": "Small tap with the rear hand, counter fast.",
+       "new": [
+        "parry"
+       ],
+       "combos": [
+        [
+         "parry",
+         "jab"
+        ],
+        [
+         "parry",
+         "jab",
+         "cross"
+        ],
+        [
+         "parry",
+         "cross"
+        ],
+        [
+         "parry",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "parry",
+         "cross"
+        ],
+        [
+         "parry",
+         "jab_body",
+         "cross"
+        ],
+        [
+         "parry",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "parry",
+         "jab",
+         "jab"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Parry jab, jab back, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Step back and return",
+       "tip": "Step out of range, then step back in with punches.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "step_back"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "step_back"
+        ],
+        [
+         "step_back",
+         "jab",
+         "cross"
+        ],
+        [
+         "step_back",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "step_back",
+         "jab",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "cross",
+         "step_back"
+        ],
+        [
+         "step_back",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab_body",
+         "cross",
+         "step_back"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Step back, jab in, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Block and fire back",
+       "tip": "Absorb on the gloves, answer with your own combo.",
+       "new": [],
+       "combos": [
+        [
+         "block",
+         "cross"
+        ],
+        [
+         "block",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "block",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "block",
+         "cross"
+        ],
+        [
+         "block",
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "block",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "block",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "block"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Block and shell, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Defense pairs",
+       "tip": "Two defensive moves, then counter.",
+       "new": [],
+       "combos": [
+        [
+         "slip",
+         "roll",
+         "cross"
+        ],
+        [
+         "parry",
+         "slip",
+         "cross"
+        ],
+        [
+         "block",
+         "roll",
+         "lead_hook"
+        ],
+        [
+         "slip",
+         "pull",
+         "cross"
+        ],
+        [
+         "parry",
+         "block",
+         "cross"
+        ],
+        [
+         "roll",
+         "slip",
+         "cross"
+        ],
+        [
+         "slip",
+         "slip",
+         "cross"
+        ],
+        [
+         "parry",
+         "slip",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Slip, roll, two, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Review: intermediate test",
+       "tip": "Everything you have, clean and controlled.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "roll",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "parry",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "pull",
+         "cross"
+        ],
+        [
+         "block",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "slip",
+         "roll",
+         "cross"
+        ],
+        [
+         "jab_body",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Nonstop one two, go",
+         "seconds": 15
+        },
+        {
+         "say": "Nonstop body shots, go",
+         "seconds": 15
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "advanced": {
+   "stages": [
+    {
+     "title": "Defense in the middle of combos",
+     "goal": "Keep punching through defense without resetting.",
+     "blocks": [
+      {
+       "focus": "Punch, slip, punch",
+       "tip": "Slip the return punch and keep firing.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "slip",
+         "cross"
+        ],
+        [
+         "jab",
+         "slip",
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross",
+         "slip",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "slip",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "slip",
+         "cross"
+        ],
+        [
+         "slip",
+         "cross",
+         "lead_hook",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Slip and two, nonstop, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Punch, roll, punch",
+       "tip": "Roll under the counter hook and come back hard.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "roll",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "roll",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "roll",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "roll",
+         "cross"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "roll",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "roll",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "roll",
+         "rear_hook",
+         "lead_hook"
+        ],
+        [
+         "lead_hook_body",
+         "lead_hook",
+         "roll",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Roll and hook, nonstop, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Pull and parry counters",
+       "tip": "Make them miss, then make them pay.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "pull",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "parry",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "pull",
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "parry",
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "pull",
+         "cross"
+        ],
+        [
+         "pull",
+         "cross",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "parry",
+         "jab",
+         "cross",
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "jab",
+         "parry",
+         "cross",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Pull back, two, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Long chains",
+       "tip": "Five and six punch combos with defense inside.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "cross",
+         "roll",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross",
+         "lead_hook",
+         "roll",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook_body",
+         "lead_hook",
+         "slip",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "rear_hook",
+         "roll",
+         "rear_hook",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "slip",
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "cross",
+         "roll"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross",
+         "pull",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Thirty second punch out, go",
+         "seconds": 30
+        }
+       ]
+      },
+      {
+       "focus": "Review: defense on the move",
+       "tip": "Never stop moving your head.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "roll",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "pull",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "parry",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "roll",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "slip",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "cross",
+         "roll",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross",
+         "slip",
+         "cross"
+        ],
+        [
+         "lead_hook_body",
+         "lead_hook",
+         "roll",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "slip",
+         "cross",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Slip, roll, counter, nonstop, go",
+         "seconds": 20
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pivots and angles",
+     "goal": "Take angles after combos instead of backing straight up.",
+     "blocks": [
+      {
+       "focus": "Pivot out",
+       "tip": "Pivot on the lead foot after the hook.",
+       "new": [
+        "pivot"
+       ],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "pivot"
+        ],
+        [
+         "jab",
+         "cross",
+         "pivot",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "pivot",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "pivot",
+         "jab"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross",
+         "pivot"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook_body",
+         "pivot"
+        ],
+        [
+         "jab",
+         "pivot",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "pivot",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Jab, pivot, repeat, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Angle then attack",
+       "tip": "New angle, fresh combo.",
+       "new": [],
+       "combos": [
+        [
+         "pivot",
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "pivot",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "pivot",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "pivot",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "pivot",
+         "lead_hook_body",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "pivot",
+         "cross",
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "pivot",
+         "cross",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "pivot",
+         "cross",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Pivot and one two, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Step back and pivot",
+       "tip": "Back out, angle off, come back in.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "step_back",
+         "pivot",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "step_back",
+         "cross"
+        ],
+        [
+         "step_back",
+         "pivot",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "cross",
+         "pivot",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "step_back",
+         "pivot",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "step_back",
+         "cross"
+        ],
+        [
+         "step_back",
+         "jab",
+         "cross",
+         "pivot"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Step back, pivot, jab, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Defense, pivot, counter",
+       "tip": "Slip or roll, take the angle, hit them.",
+       "new": [],
+       "combos": [
+        [
+         "slip",
+         "pivot",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "roll",
+         "pivot",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "slip",
+         "pivot",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "roll",
+         "pivot",
+         "lead_hook"
+        ],
+        [
+         "slip",
+         "cross",
+         "pivot",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "pull",
+         "pivot",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "roll",
+         "pivot",
+         "cross"
+        ],
+        [
+         "parry",
+         "pivot",
+         "jab",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Roll, pivot, two, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Review: ring generalship",
+       "tip": "Punch, move, angle, repeat.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "pivot"
+        ],
+        [
+         "pivot",
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back",
+         "pivot",
+         "cross"
+        ],
+        [
+         "slip",
+         "pivot",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "roll",
+         "pivot",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "roll",
+         "pivot",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "pivot",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "pivot",
+         "lead_hook_body",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "pivot",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "slip",
+         "pivot",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Thirty second punch out, go",
+         "seconds": 30
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Feints and setups",
+     "goal": "Use feints to draw reactions and land the real shot.",
+     "blocks": [
+      {
+       "focus": "Feint the jab",
+       "tip": "Small twitch, real punch behind it.",
+       "new": [
+        "feint"
+       ],
+       "combos": [
+        [
+         "feint",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "feint",
+         "jab",
+         "cross"
+        ],
+        [
+         "feint",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "feint",
+         "cross"
+        ],
+        [
+         "feint",
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "feint",
+         "jab_body",
+         "cross"
+        ],
+        [
+         "feint",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "feint",
+         "cross",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Feint, one two, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Feint high, go low",
+       "tip": "Show the head shot, rip the body.",
+       "new": [],
+       "combos": [
+        [
+         "feint",
+         "jab_body",
+         "cross"
+        ],
+        [
+         "feint",
+         "cross_body",
+         "lead_hook"
+        ],
+        [
+         "feint",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "feint",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "feint",
+         "jab",
+         "cross_body",
+         "lead_hook"
+        ],
+        [
+         "feint",
+         "cross",
+         "lead_hook_body",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "feint",
+         "lead_hook_body"
+        ],
+        [
+         "feint",
+         "lead_hook_body",
+         "rear_upper",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Body jab, level change, go",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Feint low, go high",
+       "tip": "Show the body, land the head.",
+       "new": [],
+       "combos": [
+        [
+         "jab_body",
+         "feint",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "cross_body",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab_body",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_hook_body",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "feint",
+         "jab_body",
+         "jab",
+         "cross"
+        ],
+        [
+         "cross_body",
+         "lead_hook",
+         "rear_upper"
+        ],
+        [
+         "jab_body",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "lead_hook_body",
+         "lead_hook",
+         "roll",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Body and head, nonstop, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Feint, defend, counter",
+       "tip": "Draw their punch, slip it, counter.",
+       "new": [],
+       "combos": [
+        [
+         "feint",
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "feint",
+         "roll",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "feint",
+         "pull",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "feint",
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "feint",
+         "jab",
+         "slip",
+         "cross"
+        ],
+        [
+         "feint",
+         "parry",
+         "jab",
+         "cross"
+        ],
+        [
+         "feint",
+         "cross",
+         "roll",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "feint",
+         "jab",
+         "cross",
+         "pivot",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Feint, slip, two, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Review: setups",
+       "tip": "Every combo starts with a reason.",
+       "new": [],
+       "combos": [
+        [
+         "feint",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "feint",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "feint",
+         "jab_body",
+         "cross"
+        ],
+        [
+         "feint",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "jab_body",
+         "feint",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "feint",
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "feint",
+         "roll",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "feint",
+         "jab",
+         "cross",
+         "pivot",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "feint",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "cross_body",
+         "lead_hook",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Thirty second punch out, go",
+         "seconds": 30
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Fight pace mastery",
+     "goal": "Put everything together at fight pace.",
+     "blocks": [
+      {
+       "focus": "Power and speed",
+       "tip": "Snap the first punches, sit down on the last.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook_body",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_hook",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "rear_upper",
+         "lead_hook",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Ten power crosses, go",
+         "seconds": 15
+        },
+        {
+         "say": "Thirty second punch out, go",
+         "seconds": 30
+        }
+       ]
+      },
+      {
+       "focus": "Inside fighting",
+       "tip": "Short punches, head off the line.",
+       "new": [],
+       "combos": [
+        [
+         "lead_upper",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "lead_hook_body",
+         "lead_hook",
+         "rear_upper"
+        ],
+        [
+         "rear_upper",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "roll",
+         "lead_hook",
+         "rear_upper"
+        ],
+        [
+         "lead_upper",
+         "cross",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "rear_upper",
+         "lead_hook",
+         "roll"
+        ],
+        [
+         "rear_hook_body",
+         "lead_hook",
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "slip",
+         "rear_upper",
+         "lead_hook",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Nonstop uppercuts, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Counter puncher round",
+       "tip": "Defend first, then counter in bunches.",
+       "new": [],
+       "combos": [
+        [
+         "slip",
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "roll",
+         "lead_hook",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "pull",
+         "cross",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "parry",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "slip",
+         "roll",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "block",
+         "lead_hook",
+         "cross",
+         "pivot"
+        ],
+        [
+         "parry",
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "roll",
+         "rear_hook",
+         "lead_hook",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Slip, roll, counter, nonstop, go",
+         "seconds": 20
+        }
+       ]
+      },
+      {
+       "focus": "Long combos",
+       "tip": "Five and six punches with defense and movement.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "cross",
+         "roll",
+         "cross"
+        ],
+        [
+         "feint",
+         "jab",
+         "cross",
+         "lead_hook",
+         "pivot",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook_body",
+         "lead_hook",
+         "roll",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross",
+         "lead_hook",
+         "step_back",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "slip",
+         "cross",
+         "lead_hook",
+         "pivot"
+        ],
+        [
+         "feint",
+         "jab_body",
+         "cross",
+         "lead_hook",
+         "roll",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross",
+         "pull",
+         "cross",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Thirty second punch out, go",
+         "seconds": 30
+        }
+       ]
+      },
+      {
+       "focus": "Review: championship round",
+       "tip": "Everything you own, fight pace to the bell.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "slip",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "roll",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "feint",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "slip",
+         "pivot",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_hook_body",
+         "lead_hook",
+         "rear_upper"
+        ],
+        [
+         "parry",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "pivot"
+        ],
+        [
+         "feint",
+         "jab_body",
+         "cross"
+        ],
+        [
+         "pull",
+         "cross",
+         "lead_hook_body",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "slip",
+         "cross",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Thirty second punch out, go",
+         "seconds": 30
+        },
+        {
+         "say": "Nonstop body shots, go",
+         "seconds": 15
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

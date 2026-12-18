@@ -1,0 +1,3884 @@
+{
+ "sources": [
+  {
+   "title": "16 Basic Muay Thai Combinations You Should Master First (Evolve MMA)",
+   "url": "https://evolve-mma.com/blog/16-basic-muay-thai-combinations-you-should-master-first/",
+   "takeaway": "The jab sets up most combos; jab-cross-hook finished with a rear kick, double jab-teep and jab-cross-lead elbow are core starting combinations."
+  },
+  {
+   "title": "Muay Thai Defensive Combinations That Help You Block And Create Strong Counters (Evolve MMA)",
+   "url": "https://evolve-mma.com/blog/muay-thai-defensive-combinations-that-help-you-block-and-create-strong-counters/",
+   "takeaway": "Check the roundhouse with the shin, then return with a kick to the opposite side or a straight punch combination."
+  },
+  {
+   "title": "Muay Thai Fundamentals course (Evolve University)",
+   "url": "https://evolve-university.com/courses/muay-thai/albums/muay-thai-fundamentals",
+   "takeaway": "The fundamentals curriculum treats catch-and-counter and lean-back-and-counter as their own lessons after the basic strikes."
+  },
+  {
+   "title": "Muay Thai Training Program for Beginners (Tiger Muay Thai)",
+   "url": "https://tigermuaythai.com/training/muay-thai-training-program-beginners",
+   "takeaway": "Beginner training starts with stance and footwork, then basic punches, kicks, knees and elbows with their defenses, using pad, bag and conditioning work."
+  },
+  {
+   "title": "Muay Thai Fundamentals Course (Yokkao Training)",
+   "url": "https://training.yokkao.com/courses/1844683",
+   "takeaway": "Knees, elbows and clinch are taught as separate fundamentals modules; knees are close-range weapons used in or out of the clinch."
+  },
+  {
+   "title": "Working On Your Teep (8 Limbs, Sylvie von Duuglas-Ittu)",
+   "url": "https://8limbsus.com/muay-thai-thailand/sylvies-tips-working-on-your-teeps",
+   "takeaway": "The teep acts as the fence around every other technique, controlling distance before anything else can land."
+  },
+  {
+   "title": "5 Common Mistakes To Avoid When Doing A Roundhouse Kick (FightCamp)",
+   "url": "https://blog.joinfightcamp.com/training/5-common-mistakes-to-avoid-when-doing-a-roundhouse-kick/",
+   "takeaway": "Staying flat-footed on the plant foot and incomplete hip turnover are the most common roundhouse errors."
+  },
+  {
+   "title": "Muay Thai Combos: Explained (muaythai.com)",
+   "url": "https://muaythai.com/?p=686",
+   "takeaway": "Advanced chains build on defense, such as lead check into switch kick and teep-catch setups leading to jump knees and spinning elbows."
+  },
+  {
+   "title": "Muay Thai Heavy Bag Workouts and Training Tips (Muay Thai Guy)",
+   "url": "https://muay-thai-guy.com/blog/muay-thai-heavy-bag-workouts-tips",
+   "takeaway": "Bag rounds mix combos with short timed drills (for example 30 second bursts) and progress from jab-teep work to side-specific kicks and boxing rounds."
+  },
+  {
+   "title": "The Art of Eight Limbs (Fairtex)",
+   "url": "https://www.fairtex.com/blogs/news/the-art-of-eight-limbs",
+   "takeaway": "Defines the teep as a push kick with the ball of the foot and the check as blocking a low kick with the shin."
+  }
+ ],
+ "techniques": [
+  {
+   "id": "jab",
+   "code": "1",
+   "name": "Jab",
+   "spoken": "one",
+   "side": "lead",
+   "type": "punch",
+   "howto": "Snap the left hand straight out from the chin and bring it straight back; step forward with it.",
+   "mistake": "Dropping the right hand from the face while the jab is out."
+  },
+  {
+   "id": "cross",
+   "code": "2",
+   "name": "Cross",
+   "spoken": "two",
+   "side": "rear",
+   "type": "punch",
+   "howto": "Turn the right hip and right heel, throw the right hand straight down the middle and return it to the chin.",
+   "mistake": "Arm punching without turning the hip and back foot."
+  },
+  {
+   "id": "lead_hook",
+   "code": "3",
+   "name": "Left hook",
+   "spoken": "three",
+   "side": "lead",
+   "type": "punch",
+   "howto": "Elbow up level with the fist, turn the left hip and shoulder through, keep the arm bent at about ninety degrees.",
+   "mistake": "Swinging wide with an open arm and a dropped right hand."
+  },
+  {
+   "id": "rear_hook",
+   "code": "4",
+   "name": "Right hook",
+   "spoken": "four",
+   "side": "rear",
+   "type": "punch",
+   "howto": "Turn the right hip and pivot the back foot, bring the right fist around with the elbow level.",
+   "mistake": "Loading up and telegraphing it by pulling the hand back first."
+  },
+  {
+   "id": "lead_upper",
+   "code": "5",
+   "name": "Left uppercut",
+   "spoken": "five",
+   "side": "lead",
+   "type": "punch",
+   "howto": "Dip slightly onto the left side and drive up from the legs, palm facing you, short and tight.",
+   "mistake": "Dropping the hand low and looping it, leaving the chin open."
+  },
+  {
+   "id": "rear_upper",
+   "code": "6",
+   "name": "Right uppercut",
+   "spoken": "six",
+   "side": "rear",
+   "type": "punch",
+   "howto": "Turn the right hip up and in, drive the right fist up through the middle from the legs.",
+   "mistake": "Leaning forward over the front knee and losing balance."
+  },
+  {
+   "id": "rear_kick",
+   "code": "R kick",
+   "name": "Right kick",
+   "spoken": "right kick",
+   "side": "rear",
+   "type": "kick",
+   "howto": "Step the left foot out at an angle, rise on the ball of the foot, turn the hip over and hit with the shin.",
+   "mistake": "Staying flat-footed on the plant foot so the hip cannot turn over."
+  },
+  {
+   "id": "lead_kick",
+   "code": "L kick",
+   "name": "Left switch kick",
+   "spoken": "switch kick",
+   "side": "lead",
+   "type": "kick",
+   "howto": "Make a small quick switch of the feet, then turn the left hip over and swing the shin through like a bat.",
+   "mistake": "A big slow switch step that telegraphs the kick."
+  },
+  {
+   "id": "rear_low_kick",
+   "code": "R low",
+   "name": "Right low kick",
+   "spoken": "low kick",
+   "side": "rear",
+   "type": "kick",
+   "howto": "Aim the shin at the outside of the thigh, turn the hip over and cut down through the leg.",
+   "mistake": "Kicking with the foot or instep instead of the lower shin."
+  },
+  {
+   "id": "rear_high_kick",
+   "code": "R high",
+   "name": "Right high kick",
+   "spoken": "high kick",
+   "side": "rear",
+   "type": "kick",
+   "howto": "Same turn as the body kick, lift the knee higher and let the right arm swing down for balance.",
+   "mistake": "Leaning too far back and falling away instead of turning over."
+  },
+  {
+   "id": "lead_teep",
+   "code": "L teep",
+   "name": "Left teep",
+   "spoken": "left teep",
+   "side": "lead",
+   "type": "teep",
+   "howto": "Lift the left knee to the chest, push the ball of the foot through the target and drive the hips forward.",
+   "mistake": "Pawing with the foot without lifting the knee first, so there is no push."
+  },
+  {
+   "id": "rear_teep",
+   "code": "R teep",
+   "name": "Right teep",
+   "spoken": "right teep",
+   "side": "rear",
+   "type": "teep",
+   "howto": "Lift the right knee, push off the back foot and drive the ball of the foot or heel straight through.",
+   "mistake": "Leaning back away from the teep instead of pushing the hips in."
+  },
+  {
+   "id": "rear_knee",
+   "code": "R knee",
+   "name": "Right knee",
+   "spoken": "right knee",
+   "side": "rear",
+   "type": "knee",
+   "howto": "Rise on the ball of the left foot, push the hips forward and drive the right knee straight up through the target.",
+   "mistake": "Leaning back and lifting the knee with no hip push."
+  },
+  {
+   "id": "lead_knee",
+   "code": "L knee",
+   "name": "Left knee",
+   "spoken": "left knee",
+   "side": "lead",
+   "type": "knee",
+   "howto": "Make a quick small switch, push the hips forward and drive the left knee up the middle.",
+   "mistake": "Not switching the feet, so the knee has no distance to build power."
+  },
+  {
+   "id": "rear_elbow",
+   "code": "R elbow",
+   "name": "Right elbow",
+   "spoken": "right elbow",
+   "side": "rear",
+   "type": "elbow",
+   "howto": "Turn the right hip and shoulder, slice across the target with the tip of the elbow, short and sharp.",
+   "mistake": "Swinging it wide from long range where it cannot land."
+  },
+  {
+   "id": "lead_elbow",
+   "code": "L elbow",
+   "name": "Left elbow",
+   "spoken": "left elbow",
+   "side": "lead",
+   "type": "elbow",
+   "howto": "Step in close, turn the left shoulder and cut across with the point of the elbow, right hand on the face.",
+   "mistake": "Throwing it from too far out and reaching with the shoulder."
+  },
+  {
+   "id": "block_check",
+   "code": "Check",
+   "name": "Check",
+   "spoken": "check",
+   "side": "lead",
+   "type": "defense",
+   "howto": "Lift the left shin to meet the kick, knee turned out toward the elbow, then put the foot down and fire back.",
+   "mistake": "Lifting the leg straight up so the kick lands on the knee or thigh."
+  },
+  {
+   "id": "lean_back",
+   "code": "Lean back",
+   "name": "Lean back",
+   "spoken": "lean back",
+   "side": "none",
+   "type": "defense",
+   "howto": "Shift the weight to the back foot and lean back from the hips, chin tucked and hands high, then come forward.",
+   "mistake": "Leaning back with the chin up and the hands down."
+  },
+  {
+   "id": "catch_kick",
+   "code": "Catch",
+   "name": "Catch kick",
+   "spoken": "catch",
+   "side": "none",
+   "type": "defense",
+   "howto": "Scoop the kick with the arm on the kicking side, trap it against your body and counter right away.",
+   "mistake": "Grabbing with both hands and dropping the guard."
+  },
+  {
+   "id": "step_back",
+   "code": "Step back",
+   "name": "Step back",
+   "spoken": "step back",
+   "side": "none",
+   "type": "move",
+   "howto": "Push off the front foot and step back with the back foot first, stay in stance and ready to come forward.",
+   "mistake": "Crossing the feet or bouncing straight back with the chin up."
+  },
+  {
+   "id": "jump_knee",
+   "code": "Jump knee",
+   "name": "Jumping knee",
+   "spoken": "jumping knee",
+   "side": "rear",
+   "type": "knee",
+   "howto": "Step in, jump off the left foot and drive the right knee up the middle with both hands pulling down.",
+   "mistake": "Jumping from too far out and landing off balance with the hands down."
+  },
+  {
+   "id": "spin_elbow",
+   "code": "Spin elbow",
+   "name": "Spinning elbow",
+   "spoken": "spinning elbow",
+   "side": "rear",
+   "type": "elbow",
+   "howto": "Step across, turn your back fast and swing the right elbow around, eyes find the target before it lands.",
+   "mistake": "Spinning blind without finding the target first."
+  }
+ ],
+ "levels": {
+  "beginner": {
+   "stages": [
+    {
+     "title": "Hands first",
+     "goal": "Build a clean jab, cross and hooks from a solid stance before any kicks.",
+     "blocks": [
+      {
+       "focus": "The jab",
+       "tip": "Snap it out and straight back to your chin.",
+       "new": [
+        "jab",
+        "step_back"
+       ],
+       "combos": [
+        [
+         "jab"
+        ],
+        [
+         "jab",
+         "jab"
+        ],
+        [
+         "jab",
+         "jab",
+         "jab"
+        ],
+        [
+         "jab",
+         "step_back"
+        ],
+        [
+         "step_back",
+         "jab"
+        ],
+        [
+         "jab",
+         "jab",
+         "step_back"
+        ],
+        [
+         "jab",
+         "step_back",
+         "jab"
+        ],
+        [
+         "jab",
+         "jab",
+         "jab",
+         "step_back"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Add the cross",
+       "tip": "Turn the right hip and heel, then bring it straight home.",
+       "new": [
+        "cross"
+       ],
+       "combos": [
+        [
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "jab"
+        ],
+        [
+         "cross",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back"
+        ],
+        [
+         "step_back",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross",
+         "step_back"
+        ],
+        [
+         "cross",
+         "jab"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Hooks",
+       "tip": "Elbow up level with the fist, turn the whole body.",
+       "new": [
+        "lead_hook",
+        "rear_hook"
+       ],
+       "combos": [
+        [
+         "jab",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "jab",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "cross"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Jab, cross, hook combos",
+       "tip": "Every combo ends with both hands back on your face.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "jab",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "step_back"
+        ],
+        [
+         "step_back",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross",
+         "step_back"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "cross",
+         "lead_hook"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Hands review",
+       "tip": "Mix it up but keep every punch clean.",
+       "new": [],
+       "combos": [
+        [
+         "jab"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back"
+        ],
+        [
+         "step_back",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "rear_hook"
+        ]
+       ],
+       "drills": []
+      }
+     ]
+    },
+    {
+     "title": "The Thai kick",
+     "goal": "Add the right roundhouse kick, thrown at the end of punch combinations.",
+     "blocks": [
+      {
+       "focus": "Right kick",
+       "tip": "Step out with the left foot, turn the hip over, hit with the shin.",
+       "new": [
+        "rear_kick"
+       ],
+       "combos": [
+        [
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "jab",
+         "rear_kick"
+        ],
+        [
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "rear_kick",
+         "step_back"
+        ],
+        [
+         "jab",
+         "rear_kick",
+         "step_back"
+        ],
+        [
+         "step_back",
+         "jab",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Punches into the kick",
+       "tip": "The punches open the door, the kick goes through it.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "jab",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_hook",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_hook",
+         "rear_kick",
+         "step_back"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_kick",
+         "step_back"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Kick and come back",
+       "tip": "Land the kick back in stance and fire the hands right away.",
+       "new": [],
+       "combos": [
+        [
+         "rear_kick",
+         "cross"
+        ],
+        [
+         "rear_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "rear_kick",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "rear_kick",
+         "cross"
+        ],
+        [
+         "rear_kick",
+         "step_back",
+         "jab"
+        ],
+        [
+         "rear_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "rear_kick",
+         "jab",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "rear_kick",
+         "cross"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Build the chain",
+       "tip": "Hands fast, kick heavy.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "jab",
+         "rear_kick"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "jab",
+         "rear_kick"
+        ],
+        [
+         "lead_hook",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_hook"
+        ],
+        [
+         "step_back",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "rear_kick",
+         "cross",
+         "lead_hook"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Kick review",
+       "tip": "Breathe out on every kick.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "rear_kick"
+        ],
+        [
+         "rear_kick",
+         "cross"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back"
+        ],
+        [
+         "rear_kick",
+         "jab",
+         "cross"
+        ],
+        [
+         "step_back",
+         "jab",
+         "rear_kick"
+        ]
+       ],
+       "drills": []
+      }
+     ]
+    },
+    {
+     "title": "Teep and check",
+     "goal": "Learn the lead teep to control distance and the shin check to block kicks.",
+     "blocks": [
+      {
+       "focus": "Left teep",
+       "tip": "Lift the knee first, push through with the ball of the foot.",
+       "new": [
+        "lead_teep"
+       ],
+       "combos": [
+        [
+         "lead_teep"
+        ],
+        [
+         "jab",
+         "lead_teep"
+        ],
+        [
+         "jab",
+         "jab",
+         "lead_teep"
+        ],
+        [
+         "lead_teep",
+         "jab"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "cross"
+        ],
+        [
+         "lead_teep",
+         "rear_kick"
+        ],
+        [
+         "lead_teep",
+         "step_back"
+        ],
+        [
+         "jab",
+         "lead_teep",
+         "step_back"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "cross",
+         "lead_hook"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Ten left teeps, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Check the kick",
+       "tip": "Left shin up to meet the kick, then fire straight back.",
+       "new": [
+        "block_check"
+       ],
+       "combos": [
+        [
+         "block_check"
+        ],
+        [
+         "block_check",
+         "cross"
+        ],
+        [
+         "block_check",
+         "jab",
+         "cross"
+        ],
+        [
+         "block_check",
+         "lead_teep"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "block_check",
+         "rear_kick"
+        ],
+        [
+         "block_check",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "block_check",
+         "step_back"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Check, put it down, check again, keep going",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Right teep",
+       "tip": "Push off the back foot and drive the hips through.",
+       "new": [
+        "rear_teep"
+       ],
+       "combos": [
+        [
+         "rear_teep"
+        ],
+        [
+         "jab",
+         "rear_teep"
+        ],
+        [
+         "rear_teep",
+         "jab",
+         "cross"
+        ],
+        [
+         "lead_teep",
+         "rear_teep"
+        ],
+        [
+         "lead_hook",
+         "rear_teep"
+        ],
+        [
+         "jab",
+         "jab",
+         "rear_teep"
+        ],
+        [
+         "rear_teep",
+         "step_back"
+        ],
+        [
+         "block_check",
+         "rear_teep"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Teep, punch, kick",
+       "tip": "Teep to make space, hands to close it, kick to finish.",
+       "new": [],
+       "combos": [
+        [
+         "lead_teep",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "rear_kick"
+        ],
+        [
+         "block_check",
+         "jab",
+         "cross",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "lead_teep",
+         "rear_kick"
+        ],
+        [
+         "lead_teep",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "rear_teep",
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "jab",
+         "lead_teep"
+        ],
+        [
+         "block_check",
+         "lead_teep",
+         "jab"
+        ],
+        [
+         "lead_teep",
+         "rear_kick",
+         "step_back"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Teep, teep, right kick, repeat",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Teep and check review",
+       "tip": "Stay tall on the teep, tight on the check.",
+       "new": [],
+       "combos": [
+        [
+         "lead_teep"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "lead_teep"
+        ],
+        [
+         "rear_teep",
+         "jab",
+         "cross"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "cross"
+        ],
+        [
+         "block_check",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_teep",
+         "rear_teep"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "One two, non stop, go",
+         "seconds": 15
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Knees and the full toolbox",
+     "goal": "Add the right knee and put every beginner weapon together.",
+     "blocks": [
+      {
+       "focus": "Right knee",
+       "tip": "Hips forward, drive the knee straight through the target.",
+       "new": [
+        "rear_knee"
+       ],
+       "combos": [
+        [
+         "rear_knee"
+        ],
+        [
+         "jab",
+         "rear_knee"
+        ],
+        [
+         "jab",
+         "jab",
+         "rear_knee"
+        ],
+        [
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "rear_knee",
+         "rear_knee"
+        ],
+        [
+         "rear_knee",
+         "step_back"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "block_check",
+         "rear_knee"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Ten right knees, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Hands to knee",
+       "tip": "Punch to close the distance, then knee from close range.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "lead_hook",
+         "cross",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "jab",
+         "jab",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "lead_hook",
+         "rear_knee",
+         "step_back"
+        ],
+        [
+         "rear_knee",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "jab",
+         "rear_knee"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Knee or kick",
+       "tip": "Close range knee, long range kick; read the distance.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_teep",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "rear_knee"
+        ],
+        [
+         "rear_knee",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_knee"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Right knee, right kick, alternate, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Beginner toolbox",
+       "tip": "Smooth before fast.",
+       "new": [],
+       "combos": [
+        [
+         "lead_teep",
+         "jab",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "jab",
+         "jab",
+         "rear_knee"
+        ],
+        [
+         "lead_teep",
+         "rear_teep"
+        ],
+        [
+         "rear_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "block_check",
+         "lead_teep"
+        ],
+        [
+         "jab",
+         "cross",
+         "jab",
+         "rear_kick"
+        ],
+        [
+         "lead_hook",
+         "cross",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "rear_teep",
+         "jab",
+         "cross"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Graduation round",
+       "tip": "Show everything you learned, clean and relaxed.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "cross"
+        ],
+        [
+         "block_check",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "rear_knee"
+        ],
+        [
+         "lead_hook",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "rear_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "lead_teep"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_teep",
+         "rear_teep"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Punches and knees, all out, go",
+         "seconds": 20
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "intermediate": {
+   "stages": [
+    {
+     "title": "Switch kick and low kick",
+     "goal": "Add the left switch kick and the right low kick to your punches.",
+     "blocks": [
+      {
+       "focus": "Switch kick",
+       "tip": "Small quick switch, then turn the hip like the right kick.",
+       "new": [
+        "lead_kick"
+       ],
+       "combos": [
+        [
+         "jab",
+         "lead_kick"
+        ],
+        [
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "rear_kick",
+         "lead_kick"
+        ],
+        [
+         "lead_kick",
+         "cross"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "cross",
+         "lead_kick",
+         "cross"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_kick",
+         "step_back"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Ten switch kicks, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Low kick",
+       "tip": "Shin to the outside of the thigh, turn over and cut down.",
+       "new": [
+        "rear_low_kick"
+       ],
+       "combos": [
+        [
+         "jab",
+         "rear_low_kick"
+        ],
+        [
+         "lead_hook",
+         "rear_low_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_low_kick"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_low_kick"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "rear_low_kick"
+        ],
+        [
+         "rear_low_kick",
+         "cross"
+        ],
+        [
+         "rear_low_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_teep",
+         "rear_low_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Ten low kicks, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Left and right kicks",
+       "tip": "Kick to the side opposite your last punch.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "lead_hook",
+         "rear_low_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_low_kick"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "rear_kick",
+         "lead_kick"
+        ],
+        [
+         "jab",
+         "rear_low_kick",
+         "lead_kick"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Kick, punch, kick",
+       "tip": "Every kick lands back in stance before the next strike.",
+       "new": [],
+       "combos": [
+        [
+         "rear_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "rear_low_kick",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "rear_low_kick",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_teep",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "rear_kick",
+         "jab",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "rear_low_kick",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "rear_low_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Switch kick, right kick, alternate, go",
+         "seconds": 20
+        }
+       ]
+      },
+      {
+       "focus": "Kicks review",
+       "tip": "Turn the hip over on every kick.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "lead_hook",
+         "rear_low_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "cross"
+        ],
+        [
+         "block_check",
+         "lead_kick"
+        ],
+        [
+         "block_check",
+         "rear_low_kick"
+        ],
+        [
+         "rear_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "rear_low_kick"
+        ],
+        [
+         "rear_kick",
+         "lead_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Low kicks, non stop, go",
+         "seconds": 15
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Uppercuts and left knee",
+     "goal": "Add both uppercuts and the left knee for close range.",
+     "blocks": [
+      {
+       "focus": "Uppercuts",
+       "tip": "Short dip of the knees, drive up from the legs.",
+       "new": [
+        "lead_upper",
+        "rear_upper"
+       ],
+       "combos": [
+        [
+         "jab",
+         "rear_upper"
+        ],
+        [
+         "rear_upper",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper"
+        ],
+        [
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "lead_hook",
+         "rear_upper"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "cross"
+        ],
+        [
+         "rear_upper",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "lead_upper",
+         "rear_upper"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Uppercuts, both hands, non stop",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Left knee",
+       "tip": "Quick switch, hips forward, knee up the middle.",
+       "new": [
+        "lead_knee"
+       ],
+       "combos": [
+        [
+         "rear_kick",
+         "lead_knee"
+        ],
+        [
+         "cross",
+         "lead_knee"
+        ],
+        [
+         "lead_knee",
+         "cross"
+        ],
+        [
+         "rear_knee",
+         "lead_knee"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_knee"
+        ],
+        [
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "rear_upper",
+         "lead_knee"
+        ],
+        [
+         "lead_knee",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "rear_knee",
+         "lead_knee",
+         "rear_knee"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Alternate knees, left right, go",
+         "seconds": 20
+        }
+       ]
+      },
+      {
+       "focus": "Uppercuts into knees",
+       "tip": "Get close with uppercuts, finish with a knee.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "rear_upper",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "lead_upper",
+         "cross",
+         "lead_knee"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "rear_knee"
+        ],
+        [
+         "lead_hook",
+         "rear_upper",
+         "lead_knee"
+        ],
+        [
+         "rear_upper",
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_knee"
+        ],
+        [
+         "lead_upper",
+         "rear_upper",
+         "lead_knee"
+        ],
+        [
+         "cross",
+         "lead_knee",
+         "rear_knee"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Mix the ranges",
+       "tip": "Long range kicks, mid range punches, short range knees.",
+       "new": [],
+       "combos": [
+        [
+         "lead_teep",
+         "jab",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "rear_kick",
+         "jab",
+         "rear_upper",
+         "lead_knee"
+        ],
+        [
+         "lead_upper",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_knee"
+        ],
+        [
+         "rear_low_kick",
+         "lead_hook",
+         "rear_upper"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "rear_upper",
+         "lead_hook",
+         "rear_low_kick"
+        ],
+        [
+         "lead_knee",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Teep, teep, knee, knee, repeat",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Close range review",
+       "tip": "Chin down, elbows tight.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "rear_upper"
+        ],
+        [
+         "lead_upper",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_knee"
+        ],
+        [
+         "rear_upper",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "rear_low_kick",
+         "lead_hook",
+         "rear_upper"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "cross"
+        ],
+        [
+         "lead_knee",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_teep",
+         "cross",
+         "lead_knee"
+        ],
+        [
+         "cross",
+         "lead_kick"
+        ]
+       ],
+       "drills": []
+      }
+     ]
+    },
+    {
+     "title": "Elbows",
+     "goal": "Add the right and left elbows and chain them with punches and knees.",
+     "blocks": [
+      {
+       "focus": "Right elbow",
+       "tip": "Short slicing arc across the target, other hand on your face.",
+       "new": [
+        "rear_elbow"
+       ],
+       "combos": [
+        [
+         "lead_knee",
+         "rear_elbow"
+        ],
+        [
+         "jab",
+         "rear_elbow"
+        ],
+        [
+         "lead_hook",
+         "rear_elbow"
+        ],
+        [
+         "jab",
+         "lead_hook",
+         "rear_elbow"
+        ],
+        [
+         "rear_elbow",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "jab",
+         "rear_elbow"
+        ],
+        [
+         "lead_upper",
+         "rear_elbow"
+        ],
+        [
+         "rear_elbow",
+         "lead_knee"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_elbow"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Ten right elbows, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Left elbow",
+       "tip": "Step in close, turn the shoulder, cut across.",
+       "new": [
+        "lead_elbow"
+       ],
+       "combos": [
+        [
+         "rear_knee",
+         "lead_elbow"
+        ],
+        [
+         "cross",
+         "lead_elbow"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_elbow"
+        ],
+        [
+         "lead_elbow",
+         "rear_elbow"
+        ],
+        [
+         "rear_elbow",
+         "lead_elbow"
+        ],
+        [
+         "cross",
+         "lead_elbow",
+         "rear_elbow"
+        ],
+        [
+         "lead_elbow",
+         "cross"
+        ],
+        [
+         "lead_elbow",
+         "rear_knee"
+        ],
+        [
+         "rear_upper",
+         "lead_elbow"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Elbows, left right, non stop",
+         "seconds": 20
+        }
+       ]
+      },
+      {
+       "focus": "Punches into elbows",
+       "tip": "Punch to get inside, elbow when you can touch the bag with your forearm.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_elbow"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_elbow"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "rear_elbow"
+        ],
+        [
+         "rear_upper",
+         "lead_elbow"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_elbow"
+        ],
+        [
+         "lead_upper",
+         "rear_elbow"
+        ],
+        [
+         "cross",
+         "lead_elbow",
+         "rear_elbow"
+        ],
+        [
+         "lead_hook",
+         "rear_elbow",
+         "lead_elbow"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_elbow"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Elbows and knees inside",
+       "tip": "Elbow, knee, elbow; stay tight.",
+       "new": [],
+       "combos": [
+        [
+         "lead_elbow",
+         "rear_knee"
+        ],
+        [
+         "rear_elbow",
+         "lead_knee"
+        ],
+        [
+         "lead_elbow",
+         "rear_elbow",
+         "lead_knee"
+        ],
+        [
+         "rear_knee",
+         "lead_elbow"
+        ],
+        [
+         "lead_knee",
+         "rear_elbow"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_elbow",
+         "rear_knee"
+        ],
+        [
+         "rear_elbow",
+         "lead_elbow",
+         "rear_knee"
+        ],
+        [
+         "rear_upper",
+         "lead_elbow",
+         "rear_knee"
+        ],
+        [
+         "rear_knee",
+         "lead_knee",
+         "rear_elbow"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Knees in the clinch, alternate, go",
+         "seconds": 20
+        }
+       ]
+      },
+      {
+       "focus": "Elbows review",
+       "tip": "Sharp and short, never reach.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_elbow"
+        ],
+        [
+         "lead_hook",
+         "rear_elbow"
+        ],
+        [
+         "lead_elbow",
+         "rear_elbow"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_elbow"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "rear_elbow",
+         "lead_knee"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "rear_low_kick"
+        ],
+        [
+         "lead_knee",
+         "rear_elbow"
+        ],
+        [
+         "lead_teep",
+         "cross",
+         "lead_elbow"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_elbow"
+        ]
+       ],
+       "drills": []
+      }
+     ]
+    },
+    {
+     "title": "Defense and counters",
+     "goal": "Defend with lean back, catch, check and footwork, then counter straight away.",
+     "blocks": [
+      {
+       "focus": "Lean back counter",
+       "tip": "Lean from the hips, chin tucked, then come forward with power.",
+       "new": [
+        "lean_back"
+       ],
+       "combos": [
+        [
+         "lean_back",
+         "cross"
+        ],
+        [
+         "lean_back",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lean_back",
+         "rear_kick"
+        ],
+        [
+         "lean_back",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "lean_back",
+         "lead_teep"
+        ],
+        [
+         "lean_back",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lean_back",
+         "rear_low_kick"
+        ],
+        [
+         "lean_back",
+         "jab",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Lean back and cross, ten times",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Catch and counter",
+       "tip": "Scoop the kick, keep the other hand up, counter before they pull it back.",
+       "new": [
+        "catch_kick"
+       ],
+       "combos": [
+        [
+         "catch_kick",
+         "cross"
+        ],
+        [
+         "catch_kick",
+         "rear_low_kick"
+        ],
+        [
+         "catch_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "catch_kick",
+         "rear_kick"
+        ],
+        [
+         "catch_kick",
+         "rear_elbow"
+        ],
+        [
+         "catch_kick",
+         "cross",
+         "lead_elbow"
+        ],
+        [
+         "catch_kick",
+         "rear_knee"
+        ],
+        [
+         "catch_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Check and counter",
+       "tip": "Check, land forward, answer straight away.",
+       "new": [],
+       "combos": [
+        [
+         "block_check",
+         "cross"
+        ],
+        [
+         "block_check",
+         "lead_kick"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "block_check",
+         "lead_teep"
+        ],
+        [
+         "block_check",
+         "rear_low_kick"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_elbow"
+        ],
+        [
+         "block_check",
+         "jab",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "block_check",
+         "rear_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Check, check, right kick, repeat",
+         "seconds": 20
+        }
+       ]
+      },
+      {
+       "focus": "Step back and counter",
+       "tip": "Make them miss with your feet, then step in.",
+       "new": [],
+       "combos": [
+        [
+         "step_back",
+         "cross"
+        ],
+        [
+         "step_back",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "step_back",
+         "rear_kick"
+        ],
+        [
+         "step_back",
+         "lead_teep"
+        ],
+        [
+         "step_back",
+         "jab",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "step_back",
+         "lead_kick"
+        ],
+        [
+         "step_back",
+         "cross",
+         "lead_elbow"
+        ],
+        [
+         "step_back",
+         "jab",
+         "rear_upper",
+         "lead_hook"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Counters review",
+       "tip": "Defense first, then make them pay.",
+       "new": [],
+       "combos": [
+        [
+         "lean_back",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "catch_kick",
+         "rear_low_kick"
+        ],
+        [
+         "block_check",
+         "lead_kick"
+        ],
+        [
+         "step_back",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lean_back",
+         "rear_kick"
+        ],
+        [
+         "catch_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lean_back",
+         "lead_teep"
+        ],
+        [
+         "step_back",
+         "jab",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "catch_kick",
+         "rear_elbow"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Lean back and cross, fast",
+         "seconds": 15
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "advanced": {
+   "stages": [
+    {
+     "title": "Kick-punch-kick chains",
+     "goal": "Flow from kicks to hands and back to kicks without stopping.",
+     "blocks": [
+      {
+       "focus": "High kick",
+       "tip": "Same turn as the body kick, knee higher, arm swings down for balance.",
+       "new": [
+        "rear_high_kick"
+       ],
+       "combos": [
+        [
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "rear_low_kick",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "lead_hook",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "jab",
+         "rear_low_kick",
+         "lead_hook",
+         "rear_high_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Kicks both sides, non stop",
+         "seconds": 20
+        }
+       ]
+      },
+      {
+       "focus": "Kick, punch, kick",
+       "tip": "Land every kick in stance so the next strike is ready.",
+       "new": [],
+       "combos": [
+        [
+         "rear_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "rear_low_kick",
+         "lead_hook",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "rear_kick",
+         "jab",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "rear_low_kick",
+         "lead_hook",
+         "rear_kick",
+         "lead_kick"
+        ],
+        [
+         "lead_teep",
+         "cross",
+         "lead_hook",
+         "rear_kick",
+         "lead_kick"
+        ],
+        [
+         "jab",
+         "rear_low_kick",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_kick",
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_low_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Ten second sprint, kicks only",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Long chains",
+       "tip": "Stay relaxed through the chain, power on the last strike.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "cross",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_low_kick"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_low_kick",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_teep",
+         "rear_teep",
+         "jab",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "lead_upper",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Pressure round",
+       "tip": "Walk the bag down, never take a step back.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "cross",
+         "rear_knee"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_knee",
+         "lead_knee"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "rear_kick",
+         "jab",
+         "cross",
+         "lead_knee"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "rear_knee",
+         "lead_knee"
+        ],
+        [
+         "cross",
+         "lead_elbow",
+         "rear_elbow",
+         "lead_knee"
+        ],
+        [
+         "lead_teep",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Non stop teeps, both legs",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Chains review",
+       "tip": "Keep the rhythm going from strike to strike.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "rear_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_low_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "rear_low_kick",
+         "lead_hook",
+         "rear_kick",
+         "lead_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "lead_teep",
+         "rear_teep",
+         "jab",
+         "cross",
+         "lead_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "All out, punches and kicks",
+         "seconds": 20
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Defense-counter chains",
+     "goal": "Defend, counter, and finish with a full combination.",
+     "blocks": [
+      {
+       "focus": "Check counters",
+       "tip": "Use the check as the start of your attack.",
+       "new": [],
+       "combos": [
+        [
+         "block_check",
+         "lead_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "block_check",
+         "jab",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "block_check",
+         "lead_teep",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "block_check",
+         "rear_low_kick",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_elbow",
+         "rear_knee"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "block_check",
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Check and switch kick, repeat",
+         "seconds": 20
+        }
+       ]
+      },
+      {
+       "focus": "Catch counters",
+       "tip": "Catch, counter, then keep attacking.",
+       "new": [],
+       "combos": [
+        [
+         "catch_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "catch_kick",
+         "rear_low_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "catch_kick",
+         "cross",
+         "lead_elbow",
+         "rear_knee"
+        ],
+        [
+         "catch_kick",
+         "rear_elbow",
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "catch_kick",
+         "cross",
+         "lead_hook",
+         "rear_low_kick"
+        ],
+        [
+         "catch_kick",
+         "rear_knee",
+         "lead_knee",
+         "rear_elbow"
+        ],
+        [
+         "catch_kick",
+         "cross",
+         "lead_hook",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "catch_kick",
+         "rear_low_kick",
+         "lead_hook",
+         "rear_high_kick"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Lean back counters",
+       "tip": "Make it miss by an inch, then come straight back.",
+       "new": [],
+       "combos": [
+        [
+         "lean_back",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lean_back",
+         "rear_kick",
+         "lead_kick"
+        ],
+        [
+         "lean_back",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "lean_back",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "lean_back",
+         "lead_teep",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lean_back",
+         "cross",
+         "lead_hook",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "lean_back",
+         "rear_low_kick",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lean_back",
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_low_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Lean back and cross, fast",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Attack, defend, attack",
+       "tip": "Finish your combo, defend the return, then go again.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "step_back",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick",
+         "block_check",
+         "rear_kick"
+        ],
+        [
+         "lead_teep",
+         "cross",
+         "lean_back",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "jab",
+         "cross",
+         "block_check",
+         "lead_kick"
+        ],
+        [
+         "lead_kick",
+         "step_back",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "lean_back",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "rear_kick",
+         "block_check",
+         "lead_kick",
+         "cross"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "step_back",
+         "rear_kick"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Counters review",
+       "tip": "Defense and offense are one motion.",
+       "new": [],
+       "combos": [
+        [
+         "block_check",
+         "lead_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "catch_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lean_back",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "catch_kick",
+         "rear_elbow",
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lean_back",
+         "rear_kick",
+         "lead_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "lean_back",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "catch_kick",
+         "rear_low_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "block_check",
+         "rear_low_kick",
+         "lead_hook",
+         "rear_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Check, check, kick, repeat",
+         "seconds": 20
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Inside fighting",
+     "goal": "Own close range with uppercuts, elbows and knees.",
+     "blocks": [
+      {
+       "focus": "Elbow chains",
+       "tip": "Chain elbows left and right, short and sharp.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_elbow",
+         "rear_elbow"
+        ],
+        [
+         "lead_hook",
+         "rear_elbow",
+         "lead_elbow"
+        ],
+        [
+         "rear_upper",
+         "lead_hook",
+         "rear_elbow"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_elbow",
+         "rear_elbow"
+        ],
+        [
+         "cross",
+         "lead_hook",
+         "rear_elbow",
+         "lead_knee"
+        ],
+        [
+         "lead_upper",
+         "cross",
+         "lead_elbow",
+         "rear_knee"
+        ],
+        [
+         "lead_elbow",
+         "rear_elbow",
+         "lead_elbow"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_elbow",
+         "lead_elbow"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Elbows, left right, non stop",
+         "seconds": 20
+        }
+       ]
+      },
+      {
+       "focus": "Knee chains",
+       "tip": "Hips in on every knee, pull down with the hands.",
+       "new": [],
+       "combos": [
+        [
+         "rear_knee",
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "lead_elbow",
+         "rear_knee",
+         "lead_knee"
+        ],
+        [
+         "rear_upper",
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "rear_elbow",
+         "lead_knee",
+         "rear_elbow"
+        ],
+        [
+         "rear_knee",
+         "lead_knee",
+         "rear_knee",
+         "lead_knee"
+        ],
+        [
+         "lead_hook",
+         "rear_knee",
+         "lead_knee",
+         "rear_elbow"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "rear_knee"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Knees, alternate, all out",
+         "seconds": 20
+        }
+       ]
+      },
+      {
+       "focus": "Uppercut entries",
+       "tip": "Uppercuts split the guard, elbows and knees finish.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "rear_elbow"
+        ],
+        [
+         "lead_upper",
+         "cross",
+         "lead_elbow"
+        ],
+        [
+         "rear_upper",
+         "lead_hook",
+         "cross",
+         "lead_knee"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "rear_upper",
+         "lead_knee"
+        ],
+        [
+         "lead_hook",
+         "rear_upper",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "rear_upper",
+         "lead_elbow",
+         "rear_knee"
+        ],
+        [
+         "lead_upper",
+         "rear_upper",
+         "lead_hook",
+         "rear_elbow"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_knee",
+         "rear_elbow"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Break and exit",
+       "tip": "Do damage inside, then get out with a teep or a step.",
+       "new": [],
+       "combos": [
+        [
+         "lead_elbow",
+         "rear_elbow",
+         "lead_teep"
+        ],
+        [
+         "rear_knee",
+         "lead_knee",
+         "rear_teep"
+        ],
+        [
+         "lead_elbow",
+         "rear_knee",
+         "step_back",
+         "rear_kick"
+        ],
+        [
+         "rear_upper",
+         "lead_hook",
+         "rear_elbow",
+         "step_back"
+        ],
+        [
+         "lead_knee",
+         "rear_elbow",
+         "lead_teep",
+         "cross"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_elbow",
+         "step_back",
+         "lead_kick"
+        ],
+        [
+         "rear_elbow",
+         "lead_knee",
+         "rear_teep"
+        ],
+        [
+         "rear_knee",
+         "lead_knee",
+         "step_back",
+         "rear_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Teep, teep, back to range",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Inside review",
+       "tip": "Chin down, elbows tight, keep moving forward.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_elbow",
+         "rear_elbow"
+        ],
+        [
+         "rear_knee",
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "rear_elbow"
+        ],
+        [
+         "lead_elbow",
+         "rear_knee",
+         "step_back",
+         "rear_kick"
+        ],
+        [
+         "rear_upper",
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "lead_hook",
+         "rear_elbow",
+         "lead_elbow"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_upper",
+         "rear_upper",
+         "lead_knee"
+        ],
+        [
+         "rear_elbow",
+         "lead_knee",
+         "rear_teep"
+        ],
+        [
+         "lead_upper",
+         "cross",
+         "lead_elbow",
+         "rear_knee"
+        ],
+        [
+         "lead_knee",
+         "rear_elbow",
+         "lead_teep",
+         "cross"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Knee, elbow, knee, elbow, go",
+         "seconds": 20
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Fight craft and specials",
+     "goal": "Add the jumping knee and spinning elbow, and fight full championship rounds.",
+     "blocks": [
+      {
+       "focus": "Jumping knee",
+       "tip": "Jump off the left foot, drive the right knee up the middle.",
+       "new": [
+        "jump_knee"
+       ],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "jump_knee"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "jump_knee"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "jump_knee"
+        ],
+        [
+         "jab",
+         "jab",
+         "jump_knee"
+        ],
+        [
+         "lead_teep",
+         "cross",
+         "lead_hook",
+         "jump_knee"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "jump_knee",
+         "lead_elbow"
+        ],
+        [
+         "lean_back",
+         "cross",
+         "lead_hook",
+         "jump_knee"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "jump_knee"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_hook",
+         "jump_knee"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Spinning elbow",
+       "tip": "Step across, turn fast, find the target before the elbow lands.",
+       "new": [
+        "spin_elbow"
+       ],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "spin_elbow"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "cross",
+         "lead_hook",
+         "spin_elbow"
+        ],
+        [
+         "lead_hook",
+         "cross",
+         "lead_hook",
+         "spin_elbow"
+        ],
+        [
+         "jab",
+         "jab",
+         "spin_elbow"
+        ],
+        [
+         "rear_low_kick",
+         "lead_hook",
+         "spin_elbow"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "spin_elbow"
+        ],
+        [
+         "lean_back",
+         "cross",
+         "lead_hook",
+         "spin_elbow"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_hook",
+         "spin_elbow"
+        ]
+       ],
+       "drills": []
+      },
+      {
+       "focus": "Specials mix",
+       "tip": "Specials only work when set up, so earn them with the basics.",
+       "new": [],
+       "combos": [
+        [
+         "lead_teep",
+         "cross",
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "spin_elbow"
+        ],
+        [
+         "rear_low_kick",
+         "lead_hook",
+         "jump_knee"
+        ],
+        [
+         "block_check",
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "catch_kick",
+         "rear_low_kick",
+         "cross",
+         "jump_knee"
+        ],
+        [
+         "lean_back",
+         "rear_kick",
+         "lead_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "jump_knee",
+         "lead_elbow",
+         "rear_elbow"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick",
+         "lead_kick"
+        ],
+        [
+         "lead_upper",
+         "cross",
+         "lead_hook",
+         "spin_elbow"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Ten jumping knees, go",
+         "seconds": 15
+        }
+       ]
+      },
+      {
+       "focus": "Championship round",
+       "tip": "Fight it like round five: sharp, smart, all weapons.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_kick",
+         "lead_kick"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "cross",
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "block_check",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "catch_kick",
+         "cross",
+         "lead_elbow",
+         "rear_knee"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "spin_elbow"
+        ],
+        [
+         "lean_back",
+         "cross",
+         "lead_hook",
+         "cross",
+         "lead_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "jump_knee"
+        ],
+        [
+         "rear_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "lead_elbow",
+         "rear_elbow",
+         "lead_knee",
+         "rear_teep"
+        ],
+        [
+         "lead_teep",
+         "rear_teep",
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_low_kick"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "Thirty second blitz, everything",
+         "seconds": 20
+        },
+        {
+         "say": "Teeps only, push them back",
+         "seconds": 10
+        }
+       ]
+      },
+      {
+       "focus": "Final review",
+       "tip": "Everything you have, smooth and powerful.",
+       "new": [],
+       "combos": [
+        [
+         "jab",
+         "cross",
+         "lead_hook",
+         "rear_high_kick"
+        ],
+        [
+         "block_check",
+         "lead_kick",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "catch_kick",
+         "cross",
+         "lead_hook",
+         "rear_kick"
+        ],
+        [
+         "jab",
+         "cross",
+         "lead_elbow",
+         "rear_elbow"
+        ],
+        [
+         "rear_knee",
+         "lead_knee",
+         "rear_knee"
+        ],
+        [
+         "lead_teep",
+         "jab",
+         "cross",
+         "lead_hook",
+         "spin_elbow"
+        ],
+        [
+         "lean_back",
+         "cross",
+         "lead_hook",
+         "jump_knee"
+        ],
+        [
+         "rear_low_kick",
+         "lead_hook",
+         "rear_kick",
+         "lead_kick"
+        ],
+        [
+         "jab",
+         "rear_upper",
+         "lead_hook",
+         "rear_knee"
+        ],
+        [
+         "jab",
+         "cross",
+         "step_back",
+         "cross",
+         "lead_hook"
+        ],
+        [
+         "lead_kick",
+         "cross",
+         "lead_hook",
+         "jump_knee",
+         "lead_elbow",
+         "rear_elbow"
+        ]
+       ],
+       "drills": [
+        {
+         "say": "All out finish, go",
+         "seconds": 20
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,11 +1,15 @@
 # Fight round trainer
 
-A single-page Muay Thai and boxing round timer for bag work and shadowboxing, built for an iPad.
+A Muay Thai and boxing training program for bag work and shadowboxing, built for an iPad.
 
-- Pick Muay Thai or Boxing, level (beginner, intermediate, advanced), callout pace, stance, and whether punches are called as numbers or names.
-- Set rounds, round length and rest.
-- Each round gets a random focus (for example Body work, Punch to kick, Defense and counter) so no two sessions are the same.
-- A boxing bell starts and ends rounds, a clapper sounds at 10 seconds left, and the rest period counts down with beeps.
-- Combos are called out loud and shown in large text. Tap the combo card to hear it again.
+- **Program:** 3 levels (beginner, intermediate, advanced), 4 stages each. Finish a set number of workouts (default 3) to complete a stage and move to the next.
+- **Builds round by round:** every stage has 5 rounds that each introduce new techniques. No technique is called before it has been taught.
+- **Preview:** see every round, the new techniques with how-to and common-mistake tips, and the exact combos with their call times. Reshuffle before starting.
+- **Workout:** bell, ring timer, voice and big-text combos, 10 second clapper, rest countdown. Supports orthodox and southpaw.
 
-Everything lives in `index.html`. Open it in Safari, or add it to the home screen.
+## Files
+
+- `index.html`: the whole app.
+- `data/boxing.json`, `data/muaythai.json`: the drill libraries (techniques, stages, rounds, combos, drills, sources). They were built from published coaching articles; the `sources` list in each file names them.
+
+The app loads the data files with `fetch`, so serve the folder over HTTP rather than opening `index.html` from disk.
